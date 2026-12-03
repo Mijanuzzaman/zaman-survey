@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="navy-gold">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#071326" />
+  <meta name="description" content="জামান সার্ভে এন্ড কনসালটেন্সি — প্রোপ্রাইটর: মোঃ মিজানুজ্জামান মিয়া। বি.টি.ই.বি সনদপ্রাপ্ত আমিন ও সার্ভেয়ার (রেজি নং: ৩০২৪০১৪০৮১ | 3024014081)। সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা। মোবাইল: 01740139931 (০১৭৪০১৩৯৯৩১)।" />
+  <title>জামান সার্ভে এন্ড কনসালটেন্সি — প্রিমিয়াম ভূমি জরিপ ও A4 প্রিন্ট পোর্টাল</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Bengali"', '"Hind Siliguri"', '"Inter"', 'sans-serif'],
+            en: ['"Inter"', '"Noto Sans Bengali"', '"Hind Siliguri"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Root variables for typography scaling, glass elevation, and all-over diagonal watermark */
+    :root {
+      --font-scale: 1;
+      --watermark-opacity: 0.08;
+      --watermark-gap: 124px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: calc(16px * var(--font-scale));
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding-bottom: 88px;
+      font-family: 'Noto Sans Bengali', 'Hind Siliguri', 'Inter', sans-serif;
+      line-height: 1.5;
+      overflow-x: hidden;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding-bottom: 40px;
+      }
+    }
+
+    /* Executive Color Themes with Modern Ambient Depth */
+    html[data-theme="navy-gold"] {
+      --bg-page: radial-gradient(circle at 12% 8%, rgba(14, 165, 233, 0.16), transparent 36%),
+                 radial-gradient(circle at 88% 14%, rgba(245, 158, 11, 0.15), transparent 38%),
+                 radial-gradient(circle at 50% 85%, rgba(16, 185, 129, 0.12), transparent 42%),
+                 #071326;
+      --bg-card: rgba(15, 29, 54, 0.92);
+      --bg-subtle: rgba(24, 44, 80, 0.88);
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --border-color: rgba(148, 163, 184, 0.28);
+    }
+
+    html[data-theme="ivory-soft"] {
+      --bg-page: radial-gradient(circle at 15% 10%, rgba(14, 165, 233, 0.12), transparent 35%),
+                 radial-gradient(circle at 85% 12%, rgba(245, 158, 11, 0.16), transparent 38%),
+                 radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.11), transparent 42%),
+                 #f6f3ec;
+      --bg-card: rgba(255, 253, 248, 0.97);
+      --bg-subtle: #efe9dc;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #d6cfc0;
+    }
+
+    html[data-theme="obsidian-dark"] {
+      --bg-page: radial-gradient(circle at 10% 10%, rgba(99, 102, 241, 0.15), transparent 36%),
+                 radial-gradient(circle at 90% 15%, rgba(236, 72, 153, 0.12), transparent 38%),
+                 radial-gradient(circle at 50% 85%, rgba(20, 184, 166, 0.12), transparent 42%),
+                 #030712;
+      --bg-card: rgba(11, 17, 32, 0.95);
+      --bg-subtle: rgba(19, 28, 51, 0.92);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border-color: rgba(100, 116, 139, 0.34);
+    }
+
+    body {
+      background: var(--bg-page);
+      background-attachment: fixed;
+      color: var(--text-main);
+    }
+
+    .exec-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 14px 32px -10px rgba(2, 6, 23, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .exec-card:hover {
+      box-shadow: 0 20px 40px -12px rgba(2, 6, 23, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .exec-subtle {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .exec-muted {
+      color: var(--text-muted);
+    }
+
+    .exec-input {
+      width: 100%;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-color);
+      color: var(--text-main);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+    }
+
+    .exec-input:focus {
+      border-color: #f59e0b;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.24);
+    }
+
+    /* Modern Tactile 3D Pill / Link Buttons */
+    .quick-link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 12px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: 0 3px 0 rgba(2, 6, 23, 0.35), 0 8px 20px -4px rgba(56, 189, 248, 0.32);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .quick-link-pill:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+      box-shadow: 0 5px 0 rgba(2, 6, 23, 0.42), 0 12px 24px -4px rgba(251, 191, 36, 0.42);
+    }
+
+    .quick-link-pill:active {
+      transform: translateY(1px);
+      box-shadow: 0 1px 0 rgba(2, 6, 23, 0.35);
+    }
+
+    .home-glow-btn {
+      background: linear-gradient(135deg, #38bdf8 0%, #6366f1 55%, #ec4899 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      box-shadow: 0 3px 0 rgba(15, 23, 42, 0.45), 0 0 18px rgba(99, 102, 241, 0.45);
+    }
+
+    .three-dot-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      font-weight: 900;
+      line-height: 1;
+      background: linear-gradient(135deg, rgba(251, 191, 36, 0.22), rgba(236, 72, 153, 0.22), rgba(56, 189, 248, 0.22));
+      border: 1px solid rgba(251, 191, 36, 0.48);
+      color: var(--text-main);
+      box-shadow: 0 3px 0 rgba(2, 6, 23, 0.35), 0 0 16px rgba(245, 158, 11, 0.28);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+    }
+
+    .three-dot-btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.1);
+      box-shadow: 0 5px 0 rgba(2, 6, 23, 0.42), 0 0 22px rgba(251, 191, 36, 0.45);
+    }
+
+    .three-dot-popover {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 8px);
+      width: 248px;
+      z-index: 60;
+      border-radius: 18px;
+      padding: 8px;
+      background: linear-gradient(160deg, rgba(15, 29, 54, 0.98), rgba(24, 44, 80, 0.98));
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      box-shadow: 0 22px 44px rgba(2, 6, 23, 0.65), 0 0 24px rgba(56, 189, 248, 0.2);
+      backdrop-filter: blur(16px);
+      color: #f8fafc;
+    }
+
+    .three-dot-item {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 11px;
+      border-radius: 12px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-align: left;
+      text-decoration: none;
+      color: #f8fafc;
+      background: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .three-dot-item:hover {
+      background: linear-gradient(90deg, rgba(251, 191, 36, 0.2), rgba(56, 189, 248, 0.18));
+      border-color: rgba(251, 191, 36, 0.4);
+      transform: translateX(2px);
+    }
+
+    /* Distinct Vibrant Modern Workflow Step & Room Colors */
+    .hero-vibrant-card {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.22), rgba(168, 85, 247, 0.16), rgba(245, 158, 11, 0.18)), var(--bg-card);
+      border: 1.5px solid rgba(251, 191, 36, 0.42);
+    }
+
+    .step-1-card {
+      background: linear-gradient(145deg, rgba(14, 165, 233, 0.2), rgba(59, 130, 246, 0.08)), var(--bg-card);
+      border: 1.5px solid rgba(56, 189, 248, 0.52);
+    }
+
+    .step-2-card {
+      background: linear-gradient(145deg, rgba(168, 85, 247, 0.2), rgba(236, 72, 153, 0.09)), var(--bg-card);
+      border: 1.5px solid rgba(192, 132, 252, 0.52);
+    }
+
+    .step-3-card {
+      background: linear-gradient(145deg, rgba(16, 185, 129, 0.2), rgba(20, 184, 166, 0.09)), var(--bg-card);
+      border: 1.5px solid rgba(52, 211, 153, 0.52);
+    }
+
+    .step-4-card {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.2), rgba(249, 115, 22, 0.1)), var(--bg-card);
+      border: 1.5px solid rgba(251, 191, 36, 0.55);
+    }
+
+    .step-5-card {
+      background: linear-gradient(145deg, rgba(59, 130, 246, 0.18), rgba(245, 158, 11, 0.14)), var(--bg-card);
+      border: 2px solid rgba(251, 191, 36, 0.7);
+    }
+
+    .maps-vibrant-card {
+      background: linear-gradient(145deg, rgba(6, 182, 212, 0.17), rgba(16, 185, 129, 0.08)), var(--bg-card);
+      border: 1.5px solid rgba(34, 211, 238, 0.45);
+    }
+
+    .portals-vibrant-card {
+      background: linear-gradient(145deg, rgba(99, 102, 241, 0.18), rgba(168, 85, 247, 0.08)), var(--bg-card);
+      border: 1.5px solid rgba(129, 140, 248, 0.45);
+    }
+
+    .ai-vibrant-card {
+      background: linear-gradient(145deg, rgba(20, 184, 166, 0.2), rgba(14, 165, 233, 0.09)), var(--bg-card);
+      border: 1.5px solid rgba(45, 212, 191, 0.5);
+    }
+
+    /* Dedicated Modern "অনলাইন জমির আবেদন রুম" Styling */
+    .land-application-room {
+      background: linear-gradient(135deg, rgba(236, 72, 153, 0.2), rgba(168, 85, 247, 0.18), rgba(245, 158, 11, 0.16)), var(--bg-card);
+      border: 2px solid rgba(244, 114, 182, 0.55);
+      box-shadow: 0 18px 42px -12px rgba(236, 72, 153, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .tracker-vibrant-card {
+      background: linear-gradient(145deg, rgba(249, 115, 22, 0.18), rgba(245, 158, 11, 0.08)), var(--bg-card);
+      border: 1.5px solid rgba(251, 146, 60, 0.48);
+    }
+
+    .payment-vibrant-card {
+      background: linear-gradient(145deg, rgba(16, 185, 129, 0.18), rgba(59, 130, 246, 0.09)), var(--bg-card);
+      border: 1.5px solid rgba(52, 211, 153, 0.48);
+    }
+
+    .gallery-vibrant-card {
+      background: linear-gradient(145deg, rgba(139, 92, 246, 0.18), rgba(14, 165, 233, 0.09)), var(--bg-card);
+      border: 1.5px solid rgba(167, 139, 250, 0.48);
+    }
+
+    .reviews-vibrant-card {
+      background: linear-gradient(145deg, rgba(245, 158, 11, 0.2), rgba(236, 72, 153, 0.08)), var(--bg-card);
+      border: 1.5px solid rgba(251, 191, 36, 0.5);
+    }
+
+    .tab-pill {
+      padding: 6px 12px;
+      border-radius: 12px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .tab-pill.active {
+      background: linear-gradient(135deg, #fbbf24, #f59e0b);
+      color: #090d16;
+      border-color: #fde68a;
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+    }
+
+    .tab-pill:not(.active) {
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      border-color: var(--border-color);
+    }
+
+    .tab-pill:not(.active):hover {
+      border-color: #f59e0b;
+      transform: translateY(-1px);
+    }
+
+    /* Single-Page A4 Report Sheets (#a4Sheet & #faraizA4Sheet) */
+    .a4-report-sheet {
+      background: #ffffff !important;
+      color: #0f172a !important;
+      width: 100%;
+      max-width: 194mm;
+      min-height: 274mm;
+      margin: 0 auto;
+      padding: 6mm 7.5mm;
+      border: 2px solid #0f172a;
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 18px 44px rgba(2, 6, 23, 0.38);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .a4-watermark-layer {
+      position: absolute;
+      inset: -18%;
+      z-index: 1;
+      pointer-events: none;
+      user-select: none;
+      background-repeat: repeat;
+      background-size: var(--watermark-gap) var(--watermark-gap);
+      opacity: var(--watermark-opacity);
+      transition: opacity 0.2s ease;
+    }
+
+    .a4-report-sheet.watermark-off .a4-watermark-layer {
+      opacity: 0 !important;
+    }
+
+    .a4-content-layer {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      gap: 6px;
+    }
+
+    /* Pure White Watermark-Free Signature Space Directly Above স্বাক্ষরকারী আমিন */
+    .signature-white-box {
+      position: relative;
+      z-index: 10;
+      width: 100%;
+      max-width: 220px;
+      height: 54px;
+      background-color: #ffffff !important;
+      background-image: none !important;
+      border-bottom: 1.5px dashed #334155;
+    }
+
+    /* Selective single-sheet print mode when printing Faraiz A4 only */
+    body.print-faraiz-only #step-5 {
+      display: none !important;
+    }
+
+    body.print-land-only #faraiz-a4-section {
+      display: none !important;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 8mm;
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        width: 194mm !important;
+        max-width: 194mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        font-size: 9.8pt !important;
+        line-height: 1.25 !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .print-force-show {
+        display: block !important;
+      }
+
+      #step-5, #faraiz-a4-section {
+        display: block !important;
+        border: none !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+
+      body:not(.print-faraiz-only):not(.print-land-only) #step-5 {
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+
+      .a4-report-sheet {
+        width: 194mm !important;
+        max-width: 194mm !important;
+        min-height: 278mm !important;
+        max-height: 280mm !important;
+        height: 280mm !important;
+        margin: 0 !important;
+        padding: 4.5mm 6mm !important;
+        border: 1.5px solid #0f172a !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        overflow: hidden !important;
+        page-break-inside: avoid !important;
+        page-break-after: avoid !important;
+        break-inside: avoid !important;
+        break-after: avoid !important;
+      }
+
+      .signature-white-box {
+        background-color: #ffffff !important;
+        background-image: none !important;
+        height: 54px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toastBox" class="no-print hidden fixed top-20 right-4 z-50 max-w-sm bg-gradient-to-r from-emerald-600 to-teal-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-xl border border-white/25"></div>
+
+  <!-- Executive Sticky Header -->
+  <header class="no-print exec-card sticky top-0 z-40 border-b shadow-md">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-2.5 min-w-0 no-underline text-inherit">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-500 text-slate-950 font-extrabold flex items-center justify-center shrink-0 text-sm shadow">
+          ZSC
+        </div>
+        <div class="min-w-0">
+          <div class="font-extrabold text-sm sm:text-base truncate" data-i18n="brandName">
+            জামান সার্ভে এন্ড কনসালটেন্সি
+          </div>
+          <div class="text-[11px] exec-muted truncate">
+            মোঃ মিজানুজ্জামান মিয়া • BTEB আমিন • রেজি: ৩০২৪০১৪০৮১ | 3024014081
+          </div>
+        </div>
+      </a>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+        <button type="button" onclick="goHomeTop()" class="quick-link-pill home-glow-btn">
+          🏠 হোম
+        </button>
+        <button type="button" onclick="jumpToAndPrintA4('land')" class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-400 via-yellow-400 to-orange-400 hover:from-amber-300 hover:to-orange-300 text-slate-950 text-xs font-extrabold cursor-pointer shadow-[0_0_16px_rgba(251,191,36,0.38)]">
+          🖨️ A4 প্রিন্ট
+        </button>
+        <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-300 hover:from-emerald-300 hover:to-cyan-200 text-slate-950 text-xs font-extrabold cursor-pointer shadow-[0_0_16px_rgba(45,212,191,0.38)]">
+          🖨️ ফারায়েজ A4 প্রিন্ট
+        </button>
+        <button type="button" onclick="toggleLanguage()" class="px-2.5 py-1.5 rounded-xl exec-subtle text-xs font-bold cursor-pointer hover:border-sky-400">
+          বাংলা / EN
+        </button>
+        <select id="themeSelect" aria-label="থিম নির্বাচন" onchange="changeTheme(this.value)" class="px-2.5 py-1.5 rounded-xl exec-subtle text-xs font-bold cursor-pointer">
+          <option value="navy-gold">Navy-Gold</option>
+          <option value="ivory-soft">Ivory-Soft</option>
+          <option value="obsidian-dark">Obsidian-Dark</option>
+        </select>
+        <button type="button" onclick="openAdminModal()" class="px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 hover:from-emerald-500 hover:to-cyan-500 text-white text-xs font-bold cursor-pointer shadow-[0_0_14px_rgba(16,185,129,0.35)]">
+          🔐 Admin
+        </button>
+
+        <!-- Three-Dot Menu Button & Popover -->
+        <div id="threeDotMenuWrapper" class="relative">
+          <button
+            type="button"
+            id="threeDotBtn"
+            aria-label="আরও অপশন ও নেভিগেশন মেনু"
+            aria-expanded="false"
+            onclick="toggleThreeDotMenu(event)"
+            class="three-dot-btn"
+          >
+            ⋮
+          </button>
+          <div id="threeDotDropdown" class="three-dot-popover hidden" role="menu" aria-label="দ্রুত মেনু">
+            <button type="button" role="menuitem" onclick="goHomeTop(); closeThreeDotMenu();" class="three-dot-item">
+              <span>🏠 হোম (সব বিভাগ)</span>
+              <span class="text-sky-300">↑</span>
+            </button>
+            <button type="button" role="menuitem" onclick="jumpToSection('#booking-room-section'); closeThreeDotMenu();" class="three-dot-item">
+              <span>🚪 অনলাইন জমির আবেদন রুম</span>
+              <span class="text-pink-300">→</span>
+            </button>
+            <button type="button" role="menuitem" onclick="jumpToSection('#maps-portals-section'); closeThreeDotMenu();" class="three-dot-item">
+              <span>🗺️ ৬৪ জেলার ম্যাপ ও পোর্টাল</span>
+              <span class="text-cyan-300">→</span>
+            </button>
+            <button type="button" role="menuitem" onclick="jumpToSection('#tracker-payment-section'); closeThreeDotMenu();" class="three-dot-item">
+              <span>🔎 ট্র্যাকার ও পেমেন্ট গাইড</span>
+              <span class="text-amber-300">→</span>
+            </button>
+            <button type="button" role="menuitem" onclick="jumpToSection('#gallery-reviews-section'); closeThreeDotMenu();" class="three-dot-item">
+              <span>⭐ রিভিউ ও গ্যালারি</span>
+              <span class="text-purple-300">→</span>
+            </button>
+            <div class="my-1 border-t border-white/15"></div>
+            <button type="button" role="menuitem" onclick="toggleA4Watermark(); closeThreeDotMenu();" class="three-dot-item">
+              <span>💧 জলছাপ চালু/বন্ধ</span>
+              <span class="text-emerald-300">⇄</span>
+            </button>
+            <button type="button" role="menuitem" onclick="closeThreeDotMenu(); exportJson();" class="three-dot-item">
+              <span>⬇ JSON ডেটা এক্সপোর্ট</span>
+              <span class="text-amber-300">↓</span>
+            </button>
+            <button type="button" role="menuitem" onclick="closeThreeDotMenu(); openAdminModal();" class="three-dot-item">
+              <span>🔐 অ্যাডমিন প্যানেল</span>
+              <span class="text-rose-300">↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clean Organized Workspace Tabs -->
+    <div class="exec-subtle border-x-0 border-b-0 py-2">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 flex items-center gap-2 overflow-x-auto">
+        <button type="button" data-tab="all" onclick="switchWorkspaceTab('all')" class="tab-pill active">সব বিভাগ</button>
+        <button type="button" data-tab="workflow" onclick="switchWorkspaceTab('workflow')" class="tab-pill">১–৪. জরিপ ও ফারায়েজ</button>
+        <button type="button" data-tab="a4" onclick="switchWorkspaceTab('a4')" class="tab-pill">৫. A4 প্রিন্ট রিপোর্ট (জমি ও ফারায়েজ)</button>
+        <button type="button" data-tab="maps" onclick="switchWorkspaceTab('maps')" class="tab-pill">৬. ৬৪ জেলার ম্যাপ ও পোর্টাল</button>
+        <button type="button" data-tab="assistant" onclick="switchWorkspaceTab('assistant')" class="tab-pill">৭. ভূমি সহকারী ও আবেদন রুম</button>
+        <button type="button" data-tab="records" onclick="switchWorkspaceTab('records')" class="tab-pill">৮. ট্র্যাকার, পেমেন্ট ও গাইড</button>
+        <button type="button" data-tab="media" onclick="switchWorkspaceTab('media')" class="tab-pill">৯. রিভিউ ও গ্যালারি</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-7xl mx-auto px-3 sm:px-6 pt-4 space-y-6">
+
+    <!-- Top Quick-Links Bar (All Essential Links & Actions Placed Prominantly at Top) -->
+    <section aria-label="প্রয়োজনীয় দ্রুত লিংকসমূহ" class="no-print exec-card rounded-2xl p-3 sm:px-4 sm:py-3 border border-cyan-400/35">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
+        <div class="flex items-center gap-2 text-xs font-extrabold text-amber-300 shrink-0">
+          <span class="px-2.5 py-0.5 rounded-lg bg-amber-500/20 border border-amber-400/40">⚡ জরুরি ও সরকারি ভূমি লিংক</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <a href="tel:01740139931" class="quick-link-pill bg-gradient-to-r from-emerald-600 to-green-500 text-white">
+            📞 কল: 01740139931
+          </a>
+          <a href="https://wa.me/8801740139931" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-teal-600 to-emerald-500 text-white">
+            💬 হোয়াটসঅ্যাপ
+          </a>
+          <a href="https://www.facebook.com/share/1CMjD278zW/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+            🌐 ফেসবুক পেজ
+          </a>
+          <a href="https://land.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-sky-600 to-cyan-600 text-white">
+            🏛️ ভূমি তথ্য বাতায়ন ↗
+          </a>
+          <a href="https://minland.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-indigo-600 to-violet-600 text-white">
+            📋 ভূমি মন্ত্রণালয় ↗
+          </a>
+          <a href="https://map.land.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-purple-600 to-fuchsia-600 text-white">
+            🗺️ স্মার্ট ভূমি নকশা ↗
+          </a>
+          <a href="https://dlrs.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-amber-600 to-orange-500 text-white">
+            📜 DLRS রেকর্ড ও জরিপ ↗
+          </a>
+          <a href="https://map.settlement.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-rose-600 to-pink-600 text-white">
+            🧭 অনলাইন মৌজা ম্যাপ ↗
+          </a>
+          <a href="https://www.ldtax.gov.bd/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-emerald-700 to-teal-600 text-white">
+            💳 ভূমি উন্নয়ন কর ↗
+          </a>
+          <a href="#booking-room-section" onclick="switchWorkspaceTab('all')" class="quick-link-pill bg-gradient-to-r from-pink-600 to-amber-500 text-white">
+            🚪 জমির আবেদন রুম
+          </a>
+          <button type="button" onclick="jumpToAndPrintA4('land')" class="quick-link-pill bg-gradient-to-r from-amber-400 to-yellow-400 text-slate-950">
+            🖨️ A4 প্রিন্ট
+          </button>
+          <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="quick-link-pill bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950">
+            🖨️ ফারায়েজ A4 প্রিন্ট
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- (1) Executive Hero & Overview -->
+    <section class="no-print hero-vibrant-card rounded-3xl p-4 sm:p-6 shadow-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+        <div class="lg:col-span-8 space-y-2.5">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-amber-500/25 border border-amber-400/50 text-amber-300 text-xs font-extrabold">
+            <span>জামান সার্ভে এন্ড কনসালটেন্সি</span>
+            <span>•</span>
+            <span>রেজি নং: ৩০২৪০১৪০৮১ | 3024014081</span>
+          </div>
+          <h1 class="text-xl sm:text-3xl font-extrabold leading-snug" data-i18n="heroTitle">
+            নির্ভুল ভূমি জরিপ, হানাফি ফারায়েজ হিসাব, ৬৪ জেলার ম্যাপ ও ১-পৃষ্ঠা A4 রিপোর্ট
+          </h1>
+          <p class="text-xs sm:text-sm exec-muted leading-relaxed">
+            <strong>প্রোপ্রাইটর:</strong> মোঃ মিজানুজ্জামান মিয়া (BTEB সনদপ্রাপ্ত আমিন ও সার্ভেয়ার) • <strong>ঠিকানা:</strong> সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা • <strong>ফোন/হোয়াটসঅ্যাপ:</strong> 01740139931 (০১৭৪০১৩৯৯৩১)
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="tel:01740139931" class="quick-link-pill bg-gradient-to-r from-emerald-600 to-teal-500 text-white">
+              📞 কল: 01740139931
+            </a>
+            <a href="https://wa.me/8801740139931" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-teal-600 to-cyan-500 text-white">
+              💬 হোয়াটসঅ্যাপ
+            </a>
+            <a href="https://www.facebook.com/share/1CMjD278zW/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+              🌐 ফেসবুক পেজ
+            </a>
+            <button type="button" onclick="jumpToAndPrintA4('land')" class="quick-link-pill bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950">
+              🖨️ A4 প্রিন্ট
+            </button>
+            <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="quick-link-pill bg-gradient-to-r from-emerald-400 to-teal-400 text-slate-950">
+              🖨️ ফারায়েজ A4 প্রিন্ট
+            </button>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 exec-subtle rounded-2xl p-4 space-y-2 text-xs border border-amber-400/30">
+          <div class="font-extrabold text-amber-400">প্রিমিয়াম জরিপ ও প্রিন্ট মানদণ্ড</div>
+          <div class="exec-muted">• ৫-ধাপ জরিপ, একক রূপান্তরক ও ফারায়েজ বণ্টন</div>
+          <div class="exec-muted">• ৮ বিভাগ ও ৬৪ জেলার ম্যাপ কার্ট ও ভূমি পোর্টাল</div>
+          <div class="exec-muted">• ১-পৃষ্ঠা A4 রিপোর্ট (জমি চৌহদ্দি ও হানাফি ফারায়েজ): QR কোড → লাল VERIFIED সিল → স্বাক্ষরকারী আমিন</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- (2) 5-Step Land Survey Workflow: Steps 1 to 4 -->
+    <div data-group="workflow" class="no-print space-y-6">
+
+      <!-- Step 1: Land & Mouza Details -->
+      <section id="step-1" class="step-1-card rounded-3xl p-4 sm:p-6 space-y-4">
+        <div class="border-b border-sky-400/35 pb-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="px-3 py-0.5 rounded-full bg-sky-500/25 text-sky-200 text-xs font-extrabold">ধাপ ১ • জমি ও মৌজা তথ্য</span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-1">জমি, খতিয়ান, দাগ ও গ্রাহক বিবরণ</h2>
+          </div>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-sky-500/20 text-sky-200 border border-sky-400/30">Sky-Blue Survey Module</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">রিপোর্ট নং</label>
+            <input id="rNo" type="text" value="ZSC-2026-101" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">তারিখ</label>
+            <input id="rDate" type="date" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">গ্রাহকের নাম</label>
+            <input id="rClient" type="text" value="মোঃ আব্দুল হাকিম" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">মোবাইল</label>
+            <input id="rPhone" type="text" value="01712345678" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">মৌজা ও ঠিকানা</label>
+            <input id="rMouza" type="text" value="সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">খতিয়ান নং</label>
+            <input id="rKhatianNo" type="text" value="RS-৩১২" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">দাগ নং</label>
+            <input id="rDagNo" type="text" value="১৪০৫" oninput="syncReport()" class="exec-input" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-sky-300 mb-1">জমির মালিক</label>
+            <input id="rOwner" type="text" value="মোঃ আব্দুল হাকিম" oninput="syncReport()" class="exec-input" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2: Land Unit Converter -->
+      <section id="step-2" class="step-2-card rounded-3xl p-4 sm:p-6 space-y-4">
+        <div class="border-b border-purple-400/35 pb-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="px-3 py-0.5 rounded-full bg-purple-500/25 text-purple-200 text-xs font-extrabold">ধাপ ২ • জমি পরিমাপ একক রূপান্তরক</span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-1">শতক, কাঠা, বিঘা, একর ও বর্গফুট রূপান্তর</h2>
+          </div>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-purple-500/20 text-purple-200 border border-purple-400/30">Violet-Pink Converter</span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-purple-200 mb-1">পরিমাণ</label>
+              <input id="convVal" type="number" step="any" value="10" oninput="updateConverter()" class="exec-input font-extrabold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-purple-200 mb-1">একক</label>
+              <select id="convUnit" onchange="updateConverter()" class="exec-input font-bold">
+                <option value="shotok">শতক (Shotok)</option>
+                <option value="katha">কাঠা (Katha)</option>
+                <option value="bigha">বিঘা (Bigha)</option>
+                <option value="acre">একর (Acre)</option>
+                <option value="sqft">বর্গফুট (Sq. Ft.)</option>
+              </select>
+            </div>
+          </div>
+          <div id="converterCards" class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs"></div>
+        </div>
+      </section>
+
+      <!-- Step 3: Hanafi Islamic Faraiz Property Distribution Calculator -->
+      <section id="step-3" class="step-3-card rounded-3xl p-4 sm:p-6 space-y-4">
+        <div class="border-b border-emerald-400/35 pb-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="px-3 py-0.5 rounded-full bg-emerald-500/25 text-emerald-200 text-xs font-extrabold">ধাপ ৩ • হানাফি ফারায়েজ হিসাব</span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-1">ইসলামী ফারায়েজ সম্পত্তি বণ্টন ক্যালকুলেটর (শতক ও কাঠা)</h2>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-emerald-500/20 text-emerald-200 border border-emerald-400/30">Emerald Faraiz Engine</span>
+            <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="quick-link-pill bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950">
+              🖨️ ফারায়েজ A4 প্রিন্ট
+            </button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+          <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">মোট জমি (শতক)</label>
+              <input id="faraizLand" type="number" step="any" value="100" oninput="calculateFaraid()" class="exec-input font-extrabold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">মৃত ব্যক্তি</label>
+              <select id="faraizDeceased" onchange="calculateFaraid()" class="exec-input">
+                <option value="male">পুরুষ</option>
+                <option value="female">মহিলা</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">স্বামী/স্ত্রী</label>
+              <select id="faraizSpouse" onchange="calculateFaraid()" class="exec-input">
+                <option value="1">হ্যাঁ (১ জন)</option>
+                <option value="0">না</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">ছেলে</label>
+              <input id="faraizSons" type="number" min="0" value="2" oninput="calculateFaraid()" class="exec-input" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">মেয়ে</label>
+              <input id="faraizDaughters" type="number" min="0" value="1" oninput="calculateFaraid()" class="exec-input" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-emerald-200 mb-1">মা জীবিত?</label>
+              <select id="faraizMother" onchange="calculateFaraid()" class="exec-input">
+                <option value="0">না</option>
+                <option value="1">হ্যাঁ</option>
+              </select>
+            </div>
+          </div>
+          <div class="lg:col-span-6 exec-subtle rounded-2xl p-4 text-xs sm:text-sm space-y-2 border border-emerald-400/25">
+            <div id="faraidResultBox" class="space-y-1.5"></div>
+            <div class="pt-2 border-t border-current/15 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="exec-muted font-semibold">ফারায়েজ বণ্টনের ১-পৃষ্ঠা A4 রিপোর্ট প্রস্তুত আছে</span>
+              <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-extrabold cursor-pointer">
+                🖨️ ফারায়েজ রিপোর্ট প্রিন্ট করুন
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 4: 4-Sided Measurements, Dynamic SVG Sketch & Boundaries -->
+      <section id="step-4" class="step-4-card rounded-3xl p-4 sm:p-6 space-y-4">
+        <div class="border-b border-amber-400/35 pb-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="px-3 py-0.5 rounded-full bg-amber-500/25 text-amber-200 text-xs font-extrabold">ধাপ ৪ • নকশা স্কেচ ও চৌহদ্দি</span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-1">চার বাহুর মাপ, ডায়নামিক SVG স্কেচ ও ৪ দিকের চৌহদ্দি</h2>
+          </div>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded-xl bg-amber-500/20 text-amber-200 border border-amber-400/30">Amber-Coral Sketch</span>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-amber-200 mb-1">উত্তর বাহু (ফুট)</label>
+              <input id="sideNorth" type="number" step="any" value="80" oninput="syncReport()" class="exec-input font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-amber-200 mb-1">দক্ষিণ বাহু (ফুট)</label>
+              <input id="sideSouth" type="number" step="any" value="82" oninput="syncReport()" class="exec-input font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-amber-200 mb-1">পূর্ব বাহু (ফুট)</label>
+              <input id="sideEast" type="number" step="any" value="55" oninput="syncReport()" class="exec-input font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-amber-200 mb-1">পশ্চিম বাহু (ফুট)</label>
+              <input id="sideWest" type="number" step="any" value="53" oninput="syncReport()" class="exec-input font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-rose-200 mb-1">উত্তর চৌহদ্দি</label>
+              <input id="boundNorth" type="text" value="সরকারি পাকা রাস্তা" oninput="syncReport()" class="exec-input" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-rose-200 mb-1">দক্ষিণ চৌহদ্দি</label>
+              <input id="boundSouth" type="text" value="মোঃ আব্দুর রহিমের জমি" oninput="syncReport()" class="exec-input" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-rose-200 mb-1">পূর্ব চৌহদ্দি</label>
+              <input id="boundEast" type="text" value="মোঃ সামছুল হকের ভিটা" oninput="syncReport()" class="exec-input" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-rose-200 mb-1">পশ্চিম চৌহদ্দি</label>
+              <input id="boundWest" type="text" value="চলাচলের রাস্তা" oninput="syncReport()" class="exec-input" />
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 exec-subtle rounded-2xl p-3 space-y-2 border border-amber-400/25">
+            <svg viewBox="0 0 460 210" class="w-full h-auto rounded-xl bg-white border border-slate-300">
+              <polygon id="livePlotPoly" points="110,34 350,34 356,170 104,170" fill="rgba(245,158,11,0.16)" stroke="#0f172a" stroke-width="2.5" />
+              <text id="liveSvgN" x="230" y="20" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">উত্তর: 80 ফুট</text>
+              <text id="liveSvgS" x="230" y="190" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">দক্ষিণ: 82 ফুট</text>
+              <text id="liveSvgW" x="48" y="106" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f172a">পশ্চিম: 53 ফুঃ</text>
+              <text id="liveSvgE" x="412" y="106" text-anchor="middle" font-size="11" font-weight="bold" fill="#0f172a">পূর্ব: 55 ফুঃ</text>
+              <text id="liveSvgArea" x="230" y="106" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#0f172a">মোট জমি: ১০.০৪ শতক</text>
+            </svg>
+            <div class="text-xs font-bold text-amber-300">
+              পরামর্শ: জমির সীমানা চিহ্নিত করে ভবিষ্যৎ বিরোধ এড়াতে প্রয়োজনীয় ব্যবস্থা গ্রহণ করা সমীচীন।
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Step 5A: Single-Page A4 Land Survey & Boundary Report Sheet (#step-5 / #a4Sheet) -->
+    <section id="step-5" data-group="a4" class="print-force-show step-5-card rounded-3xl p-4 sm:p-6 space-y-4 shadow-2xl">
+      <div class="no-print flex flex-wrap items-center justify-between gap-3 border-b border-amber-400/35 pb-3">
+        <div>
+          <span class="px-3 py-0.5 rounded-full bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 text-xs font-extrabold">
+            ধাপ ৫ • ১-পৃষ্ঠা A4 জমি ও চৌহদ্দি রিপোর্ট (#a4Sheet)
+          </span>
+          <h2 class="text-lg sm:text-xl font-extrabold mt-1">A4 সরেজমিন ভূমি জরিপ প্রতিবেদন ও নকশা</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="wmToggleBtn" onclick="toggleA4Watermark()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold cursor-pointer">
+            জলছাপ: চালু
+          </button>
+          <button type="button" onclick="printSpecificSheet('land')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 text-slate-950 text-xs sm:text-sm font-extrabold shadow cursor-pointer">
+            🖨️ A4 প্রিন্ট / PDF
+          </button>
+        </div>
+      </div>
+
+      <!-- Watermark Density & Opacity Bar -->
+      <div class="no-print exec-subtle rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
+        <span class="font-bold">জলছাপ নিয়ন্ত্রণ (সব জায়গায়):</span>
+        <div class="flex flex-wrap items-center gap-4">
+          <label class="flex items-center gap-2 font-semibold">
+            <span>ঘনত্ব:</span>
+            <input id="wmDensityRange" type="range" min="1" max="5" value="3" oninput="updateA4Watermark()" class="w-24 accent-amber-500 cursor-pointer" />
+          </label>
+          <label class="flex items-center gap-2 font-semibold">
+            <span>স্বচ্ছতা:</span>
+            <input id="wmOpacityRange" type="range" min="4" max="18" value="8" oninput="updateA4Watermark()" class="w-24 accent-amber-500 cursor-pointer" />
+            <span id="wmOpacityLabel" class="font-extrabold">8%</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Single-Page A4 Sheet (Land Survey) -->
+      <div class="overflow-x-auto pb-1">
+        <div id="a4Sheet" class="a4-report-sheet">
+          <!-- All-Over Diagonal Company Watermark Layer -->
+          <div id="a4WatermarkLayer" class="a4-watermark-layer" aria-hidden="true"></div>
+
+          <div id="a4ContentLayer" class="a4-content-layer">
+            <div>
+              <!-- A4 Letterhead -->
+              <div class="flex items-start justify-between gap-3 border-b-2 border-slate-900 pb-1.5">
+                <div>
+                  <div class="inline-block bg-slate-900 text-amber-400 text-[9px] font-extrabold px-2 py-0.5 rounded">
+                    BTEB CERTIFIED AMIN &amp; SURVEYOR
+                  </div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-slate-950 leading-tight mt-0.5">
+                    জামান সার্ভে এন্ড কনসালটেন্সি
+                  </h3>
+                  <p class="text-[10px] font-bold text-slate-800">
+                    প্রোপ্রাইটর: মোঃ মিজানুজ্জামান মিয়া • রেজি নং: ৩০২৪০১৪০৮১ | 3024014081
+                  </p>
+                  <p class="text-[10px] font-semibold text-slate-800">
+                    ঠিকানা: সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা • মোবাইল: 01740139931 (০১৭৪০১৩৯৯৩১)
+                  </p>
+                </div>
+                <div class="text-right text-[10px] shrink-0">
+                  <div class="font-extrabold text-slate-950">রিপোর্ট নং: <span id="a4No">ZSC-2026-101</span></div>
+                  <div class="text-slate-700 font-bold">তারিখ: <span id="a4Date">--</span></div>
+                </div>
+              </div>
+
+              <!-- Title Strip -->
+              <div class="bg-slate-900 text-white text-center font-bold text-xs py-1 my-1.5 rounded">
+                সরেজমিন ভূমি জরিপ প্রতিবেদন, ৪-দিকের চৌহদ্দি ও জমির পূর্ণাঙ্গ নকশা
+              </div>
+
+              <!-- Metadata Table -->
+              <table class="w-full border-collapse border border-slate-800 text-[10px] mb-1.5 bg-white/90">
+                <tbody>
+                  <tr>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100 w-[16%]">গ্রাহক</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold w-[34%]" id="a4Client">মোঃ আব্দুল হাকিম</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100 w-[16%]">মোবাইল</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold w-[34%]" id="a4Phone">01712345678</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">মৌজা/ঠিকানা</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4Mouza">সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">মালিক</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4Owner">মোঃ আব্দুল হাকিম</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">খতিয়ান নং</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4Khatian">RS-৩১২</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">দাগ নং</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4Dag">১৪০৫</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <!-- A4 Plot Sketch -->
+              <div class="border border-slate-900 rounded p-1.5 mb-1.5 bg-white/90">
+                <div class="flex items-center justify-between text-[10px] font-extrabold text-slate-900 border-b border-slate-300 pb-0.5 mb-1">
+                  <span>জমির পূর্ণাঙ্গ নকশা</span>
+                  <span>উত্তর ▲</span>
+                </div>
+                <svg viewBox="0 0 500 128" class="w-full max-h-[112px] h-auto mx-auto block">
+                  <polygon id="a4PlotPoly" points="120,22 380,22 386,102 114,102" fill="rgba(217,119,6,0.14)" stroke="#0f172a" stroke-width="2.2" />
+                  <text id="a4SvgN" x="250" y="12" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">উত্তর: 80 ফুট</text>
+                  <text id="a4SvgS" x="250" y="118" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#0f172a">দক্ষিণ: 82 ফুট</text>
+                  <text id="a4SvgW" x="56" y="66" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f172a">পশ্চিম: 53 ফুঃ</text>
+                  <text id="a4SvgE" x="444" y="66" text-anchor="middle" font-size="10" font-weight="bold" fill="#0f172a">পূর্ব: 55 ফুঃ</text>
+                  <text id="a4SvgArea" x="250" y="66" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#0f172a">মোট জমি: ১০.০৪ শতক</text>
+                </svg>
+              </div>
+
+              <!-- Measurement & 4-Sided Boundaries -->
+              <div class="grid grid-cols-2 gap-2 text-[10px] mb-1">
+                <table class="w-full border-collapse border border-slate-800 bg-white/90">
+                  <thead>
+                    <tr class="bg-slate-900 text-white">
+                      <th colspan="2" class="px-2 py-0.5 text-left">পরিমাপ বিবরণী</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="border border-slate-800 px-2 py-0.5 font-bold">গড় দৈর্ঘ্য</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold text-right" id="a4AvgL">৮১.০০ ফুট</td>
+                    </tr>
+                    <tr>
+                      <td class="border border-slate-800 px-2 py-0.5 font-bold">গড় প্রস্থ</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold text-right" id="a4AvgW">৫৪.০০ ফুট</td>
+                    </tr>
+                    <tr class="bg-amber-100/90">
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold">মোট জমি</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-black text-right" id="a4Total">১০.০৪ শতক</td>
+                    </tr>
+                  </tbody>
+                </table>
+
+                <table class="w-full border-collapse border border-slate-800 bg-white/90">
+                  <thead>
+                    <tr class="bg-slate-900 text-white">
+                      <th colspan="2" class="px-2 py-0.5 text-left">চৌহদ্দি (৪ দিকের সীমানা)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100 w-[28%]">উত্তর / দক্ষিণ</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-bold"><span id="a4BN">সরকারি পাকা রাস্তা</span> / <span id="a4BS">মোঃ আব্দুর রহিমের জমি</span></td>
+                    </tr>
+                    <tr>
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">পূর্ব</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4BE">মোঃ সামছুল হকের ভিটা</td>
+                    </tr>
+                    <tr>
+                      <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">পশ্চিম</td>
+                      <td class="border border-slate-800 px-2 py-0.5 font-bold" id="a4BW">চলাচলের রাস্তা</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Advisory Note -->
+              <div class="border border-slate-800 bg-amber-50/90 px-2 py-0.5 rounded text-[9.5px] font-bold text-slate-900">
+                পরামর্শ: জমির সীমানা চিহ্নিত করে ভবিষ্যৎ বিরোধ এড়াতে প্রয়োজনীয় ব্যবস্থা গ্রহণ করা সমীচীন।
+              </div>
+            </div>
+
+            <!-- Exact Left-to-Right Verification Footer: (1) QR Code -> (2) Bold Red Circular VERIFIED Seal -> (3) Signatory Amin -->
+            <div class="flex flex-row items-end justify-between gap-2.5 border-t-2 border-slate-900 pt-1.5 bg-white">
+              <!-- (1) QR কোড -->
+              <div class="flex flex-col items-center text-center shrink-0 w-20 bg-white">
+                <svg id="a4QrSvg" viewBox="0 0 63 63" class="w-12 h-12 border border-slate-900 p-0.5 bg-white"></svg>
+                <span class="text-[8.5px] font-extrabold text-slate-900 mt-0.5">QR কোড</span>
+              </div>
+
+              <!-- (2) Bold Red Circular VERIFIED Seal -->
+              <div class="flex items-center justify-center shrink-0 bg-white">
+                <svg viewBox="0 0 260 260" class="w-24 h-24 shrink-0" role="img" aria-label="জামান সার্ভে এন্ড কনসালটেন্সি লাল ভেরিফাই সিল">
+                  <defs>
+                    <path id="zscSealTopArc" d="M 26,136 A 104,104 0 0,1 234,136" fill="none" />
+                  </defs>
+                  <circle cx="130" cy="130" r="122" fill="none" stroke="#dc2626" stroke-width="7.5" />
+                  <circle cx="130" cy="130" r="114" fill="none" stroke="#dc2626" stroke-width="3" />
+                  <circle cx="130" cy="130" r="88" fill="none" stroke="#dc2626" stroke-width="3.5" />
+
+                  <text fill="#dc2626" font-size="15.5" font-weight="900">
+                    <textPath href="#zscSealTopArc" startOffset="50%" text-anchor="middle">
+                      জামান সার্ভে এন্ড কনসালটেন্সি
+                    </textPath>
+                  </text>
+
+                  <!-- Stars -->
+                  <polygon points="20,126 22.6,131.5 28.5,132 24,136 25.4,141.8 20,138.6 14.6,141.8 16,136 11.5,132 17.4,131.5" fill="#dc2626" />
+                  <polygon points="240,126 242.6,131.5 248.5,132 244,136 245.4,141.8 240,138.6 234.6,141.8 236,136 231.5,132 237.4,131.5" fill="#dc2626" />
+
+                  <!-- Surveyor Tripod & Field House Emblem -->
+                  <g fill="#dc2626" stroke="#dc2626" stroke-width="1.5">
+                    <circle cx="76" cy="91" r="6" />
+                    <rect x="75" y="96" width="2" height="7" />
+                    <circle cx="173" cy="87" r="7" />
+                    <rect x="172" y="93" width="2.2" height="9.5" />
+                    <polygon points="193,94 206,82 219,94" />
+                    <rect x="196" y="94" width="20" height="9" />
+                    <rect x="204" y="97" width="4" height="6" fill="#ffffff" stroke="none" />
+                    <path d="M 62,105 Q 130,101 198,105" fill="none" stroke-width="2.4" />
+                    <rect x="122" y="54" width="16" height="15" rx="2" />
+                    <circle cx="130" cy="61.5" r="4" fill="#ffffff" />
+                    <circle cx="130" cy="61.5" r="1.8" />
+                    <line x1="127" y1="73" x2="112" y2="107" stroke-width="3.4" />
+                    <line x1="130" y1="73" x2="130" y2="107" stroke-width="3.2" />
+                    <line x1="133" y1="73" x2="148" y2="107" stroke-width="3.4" />
+                  </g>
+
+                  <!-- Checkmark VERIFIED Pill -->
+                  <rect x="52" y="109" width="156" height="25" rx="12.5" fill="#dc2626" />
+                  <circle cx="66" cy="121.5" r="8" fill="#ffffff" />
+                  <polyline points="62,121.5 65,125 70.5,118.5" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="142" y="126.5" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="900" letter-spacing="1.3">VERIFIED</text>
+
+                  <line x1="56" y1="139" x2="204" y2="139" stroke="#dc2626" stroke-width="2.6" />
+                  <text x="130" y="151" text-anchor="middle" fill="#dc2626" font-size="10.2" font-weight="900">আমিন: মোঃ মিজানুজ্জামান মিয়া</text>
+                  <text x="130" y="163" text-anchor="middle" fill="#dc2626" font-size="9.2" font-weight="900">সরকারি Certified Amin</text>
+                  <text x="130" y="174" text-anchor="middle" fill="#dc2626" font-size="7.9" font-weight="900">রেজি নং: ৩০২৪০১৪০৮১ | Reg: 3024014081</text>
+
+                  <line x1="62" y1="179" x2="198" y2="179" stroke="#dc2626" stroke-width="2.4" />
+                  <text x="130" y="190" text-anchor="middle" fill="#dc2626" font-size="8.3" font-weight="900">ঠিকানা: সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা</text>
+                  <text x="130" y="201" text-anchor="middle" fill="#dc2626" font-size="8.7" font-weight="900">মোবাইল: 01740139931</text>
+
+                  <polygon points="130,212 132.2,217 137.5,217.5 133.4,221 134.7,226 130,223.2 125.3,226 126.6,221 122.5,217.5 127.8,217" fill="#dc2626" />
+                </svg>
+              </div>
+
+              <!-- (3) Signatory Amin Block (Pure White Watermark-Free Space Above & Minimal Clean Lines Underneath) -->
+              <div class="flex flex-col items-end text-right flex-1 min-w-[155px] bg-white">
+                <div class="signature-white-box" aria-hidden="true"></div>
+                <div class="w-full max-w-[220px] pt-0.5 bg-white">
+                  <div class="text-[10.5px] font-extrabold text-slate-950">স্বাক্ষরকারী আমিন</div>
+                  <div class="text-[9.5px] font-bold text-slate-800">মোঃ মিজানুজ্জামান মিয়া</div>
+                  <div class="text-[9px] font-semibold text-slate-700">রেজি নং: ৩০২৪০১৪০৮১</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 5B: Single-Page A4 Hanafi Faraiz Distribution Report Sheet (#faraiz-a4-section / #faraizA4Sheet) -->
+    <section id="faraiz-a4-section" data-group="a4" class="print-force-show step-3-card rounded-3xl p-4 sm:p-6 space-y-4 shadow-2xl">
+      <div class="no-print flex flex-wrap items-center justify-between gap-3 border-b border-emerald-400/35 pb-3">
+        <div>
+          <span class="px-3 py-0.5 rounded-full bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950 text-xs font-extrabold">
+            ধাপ ৩ ও ৫ • ১-পৃষ্ঠা A4 হানাফি ফারায়েজ রিপোর্ট (#faraizA4Sheet)
+          </span>
+          <h2 class="text-lg sm:text-xl font-extrabold mt-1">A4 ইসলামী ফারায়েজ সম্পত্তি বণ্টন বিবরণী</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" id="faraizWmToggleBtn" onclick="toggleA4Watermark()" class="px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold cursor-pointer">
+            জলছাপ: চালু
+          </button>
+          <button type="button" onclick="printSpecificSheet('faraiz')" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-400 to-teal-300 hover:from-emerald-300 hover:to-teal-200 text-slate-950 text-xs sm:text-sm font-extrabold shadow cursor-pointer">
+            🖨️ ফারায়েজ A4 প্রিন্ট
+          </button>
+        </div>
+      </div>
+
+      <!-- Single-Page A4 Sheet (Hanafi Faraiz) -->
+      <div class="overflow-x-auto pb-1">
+        <div id="faraizA4Sheet" class="a4-report-sheet">
+          <!-- All-Over Diagonal Company Watermark Layer -->
+          <div id="faraizWatermarkLayer" class="a4-watermark-layer" aria-hidden="true"></div>
+
+          <div class="a4-content-layer">
+            <div>
+              <!-- A4 Letterhead -->
+              <div class="flex items-start justify-between gap-3 border-b-2 border-slate-900 pb-1.5">
+                <div>
+                  <div class="inline-block bg-slate-900 text-emerald-300 text-[9px] font-extrabold px-2 py-0.5 rounded">
+                    HANAFI FARAIZ &amp; LAND SURVEY DIVISION
+                  </div>
+                  <h3 class="text-base sm:text-lg font-extrabold text-slate-950 leading-tight mt-0.5">
+                    জামান সার্ভে এন্ড কনসালটেন্সি
+                  </h3>
+                  <p class="text-[10px] font-bold text-slate-800">
+                    প্রোপ্রাইটর: মোঃ মিজানুজ্জামান মিয়া • রেজি নং: ৩০২৪০১৪০৮১ | 3024014081
+                  </p>
+                  <p class="text-[10px] font-semibold text-slate-800">
+                    ঠিকানা: সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা • মোবাইল: 01740139931 (০১৭৪০১৩৯৯৩১)
+                  </p>
+                </div>
+                <div class="text-right text-[10px] shrink-0">
+                  <div class="font-extrabold text-slate-950">রিপোর্ট নং: <span id="fa4No">ZSC-2026-101</span></div>
+                  <div class="text-slate-700 font-bold">তারিখ: <span id="fa4Date">--</span></div>
+                </div>
+              </div>
+
+              <!-- Title Strip -->
+              <div class="bg-emerald-950 text-white text-center font-bold text-xs py-1 my-1.5 rounded">
+                হানাফি ফারায়েজ অনুযায়ী ওয়ারিশগণের সম্পত্তি বণ্টন রিপোর্ট (শতক ও কাঠা)
+              </div>
+
+              <!-- Metadata & Estate Summary Table -->
+              <table class="w-full border-collapse border border-slate-800 text-[10px] mb-1.5 bg-white/90">
+                <tbody>
+                  <tr>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100 w-[18%]">গ্রাহক / আবেদনকারী</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold w-[32%]" id="fa4Client">মোঃ আব্দুল হাকিম</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100 w-[18%]">মৃত ব্যক্তি</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold w-[32%]" id="fa4Deceased">পুরুষ</td>
+                  </tr>
+                  <tr>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">মৌজা / ঠিকানা</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold" id="fa4Mouza">সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">খতিয়ান / দাগ</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-bold"><span id="fa4Khatian">RS-৩১২</span> / <span id="fa4Dag">১৪০৫</span></td>
+                  </tr>
+                  <tr class="bg-emerald-50/90">
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">মোট বণ্টনযোগ্য জমি</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-black text-slate-950" id="fa4TotalShotok">১০০.০০ শতক</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-extrabold bg-slate-100">কাঠায় রূপান্তর (১ কাঠা = ১.৬৫ শঃ)</td>
+                    <td class="border border-slate-800 px-2 py-0.5 font-black text-slate-950" id="fa4TotalKatha">৬০.৬০৬১ কাঠা</td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <!-- Heir Distribution Breakdown Table -->
+              <div class="border border-slate-900 rounded p-1.5 mb-1.5 bg-white/95">
+                <div class="text-[10px] font-extrabold text-slate-900 border-b border-slate-300 pb-0.5 mb-1">
+                  ওয়ারিশভিত্তিক ফারায়েজ অংশ ও জমির পরিমাণ বিবরণী
+                </div>
+                <table class="w-full border-collapse border border-slate-800 text-[10px] bg-white">
+                  <thead>
+                    <tr class="bg-slate-900 text-white">
+                      <th class="border border-slate-800 px-2 py-1 text-left">ওয়ারিশের পরিচয়</th>
+                      <th class="border border-slate-800 px-2 py-1 text-center">অংশ / হার</th>
+                      <th class="border border-slate-800 px-2 py-1 text-right">জমি (শতক)</th>
+                      <th class="border border-slate-800 px-2 py-1 text-right">জমি (কাঠা)</th>
+                    </tr>
+                  </thead>
+                  <tbody id="fa4TableBody"></tbody>
+                  <tfoot>
+                    <tr class="bg-amber-100 font-black">
+                      <td class="border border-slate-800 px-2 py-1" colspan="2">সর্বমোট বণ্টিত জমি</td>
+                      <td class="border border-slate-800 px-2 py-1 text-right" id="fa4SumShotok">১০০.০০০ শতক</td>
+                      <td class="border border-slate-800 px-2 py-1 text-right" id="fa4SumKatha">৬০.৬০৬ কাঠা</td>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
+
+              <!-- Faraiz Advisory Note -->
+              <div class="border border-slate-800 bg-amber-50/90 px-2 py-1 rounded text-[9.5px] font-bold text-slate-900">
+                পরামর্শ: ঋণ, অসিয়ত ও দাফন-কাফনের খরচ পরিশোধের পর অবশিষ্ট পরিত্যক্ত সম্পত্তিতে হানাফি ফারায়েজ নীতি অনুযায়ী এই হিসাব প্রযোজ্য।
+              </div>
+            </div>
+
+            <!-- Exact Left-to-Right Verification Footer: (1) QR Code -> (2) Bold Red Circular VERIFIED Seal -> (3) Signatory Amin -->
+            <div class="flex flex-row items-end justify-between gap-2.5 border-t-2 border-slate-900 pt-1.5 bg-white">
+              <!-- (1) QR কোড -->
+              <div class="flex flex-col items-center text-center shrink-0 w-20 bg-white">
+                <svg id="fa4QrSvg" viewBox="0 0 63 63" class="w-12 h-12 border border-slate-900 p-0.5 bg-white"></svg>
+                <span class="text-[8.5px] font-extrabold text-slate-900 mt-0.5">QR কোড</span>
+              </div>
+
+              <!-- (2) Bold Red Circular VERIFIED Seal -->
+              <div class="flex items-center justify-center shrink-0 bg-white">
+                <svg viewBox="0 0 260 260" class="w-24 h-24 shrink-0" role="img" aria-label="জামান সার্ভে এন্ড কনসালটেন্সি লাল ভেরিফাই সিল">
+                  <defs>
+                    <path id="zscFaraizSealTopArc" d="M 26,136 A 104,104 0 0,1 234,136" fill="none" />
+                  </defs>
+                  <circle cx="130" cy="130" r="122" fill="none" stroke="#dc2626" stroke-width="7.5" />
+                  <circle cx="130" cy="130" r="114" fill="none" stroke="#dc2626" stroke-width="3" />
+                  <circle cx="130" cy="130" r="88" fill="none" stroke="#dc2626" stroke-width="3.5" />
+
+                  <text fill="#dc2626" font-size="15.5" font-weight="900">
+                    <textPath href="#zscFaraizSealTopArc" startOffset="50%" text-anchor="middle">
+                      জামান সার্ভে এন্ড কনসালটেন্সি
+                    </textPath>
+                  </text>
+
+                  <polygon points="20,126 22.6,131.5 28.5,132 24,136 25.4,141.8 20,138.6 14.6,141.8 16,136 11.5,132 17.4,131.5" fill="#dc2626" />
+                  <polygon points="240,126 242.6,131.5 248.5,132 244,136 245.4,141.8 240,138.6 234.6,141.8 236,136 231.5,132 237.4,131.5" fill="#dc2626" />
+
+                  <g fill="#dc2626" stroke="#dc2626" stroke-width="1.5">
+                    <circle cx="76" cy="91" r="6" />
+                    <rect x="75" y="96" width="2" height="7" />
+                    <circle cx="173" cy="87" r="7" />
+                    <rect x="172" y="93" width="2.2" height="9.5" />
+                    <polygon points="193,94 206,82 219,94" />
+                    <rect x="196" y="94" width="20" height="9" />
+                    <rect x="204" y="97" width="4" height="6" fill="#ffffff" stroke="none" />
+                    <path d="M 62,105 Q 130,101 198,105" fill="none" stroke-width="2.4" />
+                    <rect x="122" y="54" width="16" height="15" rx="2" />
+                    <circle cx="130" cy="61.5" r="4" fill="#ffffff" />
+                    <circle cx="130" cy="61.5" r="1.8" />
+                    <line x1="127" y1="73" x2="112" y2="107" stroke-width="3.4" />
+                    <line x1="130" y1="73" x2="130" y2="107" stroke-width="3.2" />
+                    <line x1="133" y1="73" x2="148" y2="107" stroke-width="3.4" />
+                  </g>
+
+                  <rect x="52" y="109" width="156" height="25" rx="12.5" fill="#dc2626" />
+                  <circle cx="66" cy="121.5" r="8" fill="#ffffff" />
+                  <polyline points="62,121.5 65,125 70.5,118.5" fill="none" stroke="#dc2626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+                  <text x="142" y="126.5" text-anchor="middle" fill="#ffffff" font-size="14.5" font-weight="900" letter-spacing="1.3">VERIFIED</text>
+
+                  <line x1="56" y1="139" x2="204" y2="139" stroke="#dc2626" stroke-width="2.6" />
+                  <text x="130" y="151" text-anchor="middle" fill="#dc2626" font-size="10.2" font-weight="900">আমিন: মোঃ মিজানুজ্জামান মিয়া</text>
+                  <text x="130" y="163" text-anchor="middle" fill="#dc2626" font-size="9.2" font-weight="900">সরকারি Certified Amin</text>
+                  <text x="130" y="174" text-anchor="middle" fill="#dc2626" font-size="7.9" font-weight="900">রেজি নং: ৩০২৪০১৪০৮১ | Reg: 3024014081</text>
+
+                  <line x1="62" y1="179" x2="198" y2="179" stroke="#dc2626" stroke-width="2.4" />
+                  <text x="130" y="190" text-anchor="middle" fill="#dc2626" font-size="8.3" font-weight="900">ঠিকানা: সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা</text>
+                  <text x="130" y="201" text-anchor="middle" fill="#dc2626" font-size="8.7" font-weight="900">মোবাইল: 01740139931</text>
+
+                  <polygon points="130,212 132.2,217 137.5,217.5 133.4,221 134.7,226 130,223.2 125.3,226 126.6,221 122.5,217.5 127.8,217" fill="#dc2626" />
+                </svg>
+              </div>
+
+              <!-- (3) Signatory Amin Block (Pure White Watermark-Free Space Above & Minimal Clean Lines Underneath) -->
+              <div class="flex flex-col items-end text-right flex-1 min-w-[155px] bg-white">
+                <div class="signature-white-box" aria-hidden="true"></div>
+                <div class="w-full max-w-[220px] pt-0.5 bg-white">
+                  <div class="text-[10.5px] font-extrabold text-slate-950">স্বাক্ষরকারী আমিন</div>
+                  <div class="text-[9.5px] font-bold text-slate-800">মোঃ মিজানুজ্জামান মিয়া</div>
+                  <div class="text-[9px] font-semibold text-slate-700">রেজি নং: ৩০২৪০১৪০৮১</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- (3) Organized Modules: 64-District Map Builder & Cart + BD Land Portals & 8 Divisions -->
+    <section id="maps-portals-section" data-group="maps" class="no-print grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 maps-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-extrabold">🗺️ ৬৪ জেলার ম্যাপ তৈরি ও বিক্রয় কার্ট</h2>
+          <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">৮ বিভাগ • ৬৪ জেলা</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+          <div>
+            <label class="block text-xs font-bold exec-muted mb-1">বিভাগ</label>
+            <select id="divSelect" onchange="populateDistricts()" class="exec-input font-bold"></select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold exec-muted mb-1">জেলা</label>
+            <select id="distSelect" class="exec-input font-bold"></select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold exec-muted mb-1">ম্যাপ ধরন ও মূল্য</label>
+            <select id="mapTypeSelect" class="exec-input font-bold">
+              <option value="মৌজা/দাগ ম্যাপ|1200">মৌজা/দাগ ম্যাপ (৳১,২০০)</option>
+              <option value="জেলা ও উপজেলা ম্যাপ|1500">জেলা ও উপজেলা (৳১,৫০০)</option>
+              <option value="কাস্টম প্লট ম্যাপ|2000">কাস্টম প্লট ম্যাপ (৳২,০০০)</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex justify-end">
+          <button type="button" onclick="addMapToCart()" class="quick-link-pill bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950">
+            + কার্টে ম্যাপ যোগ করুন
+          </button>
+        </div>
+        <div class="exec-subtle rounded-2xl p-3.5 space-y-2 border border-cyan-400/25">
+          <div class="flex items-center justify-between text-xs font-extrabold border-b border-current/15 pb-1.5">
+            <span>🧾 বিক্রয় কার্ট ও অর্ডার স্লিপ</span>
+            <button type="button" onclick="clearCart()" class="text-rose-400 hover:underline cursor-pointer">খালি করুন</button>
+          </div>
+          <div id="cartItemsBox" class="space-y-1.5 text-xs"></div>
+          <div id="orderSlipBox" class="pt-2 border-t border-current/15 flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold"></div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 portals-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="text-lg font-extrabold">🌐 বাংলাদেশের ভূমি ওয়েবসাইট</h2>
+          <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-200 border border-indigo-400/35">অফিসিয়াল পোর্টাল</span>
+        </div>
+        <input id="portalSearch" type="text" oninput="renderPortals()" placeholder="খতিয়ান, নামজারি, কর, মৌজা খুঁজুন..." class="exec-input" />
+        <div id="portalList" class="space-y-2 max-h-72 overflow-y-auto pr-1"></div>
+      </div>
+    </section>
+
+    <!-- AI Assistant "জামান ভূমি সহকারী" & Dedicated "অনলাইন জমির আবেদন রুম" -->
+    <section id="ai-booking-section" data-group="assistant" class="no-print grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-6 ai-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-teal-500/25 text-teal-200 border border-teal-400/40 text-[11px] font-extrabold">ফ্রি ও ব্যবহারসীমাযুক্ত AI</span>
+            <h2 class="text-lg font-extrabold mt-0.5">🤖 জামান ভূমি সহকারী</h2>
+          </div>
+          <div class="text-right text-xs">
+            <div class="font-extrabold text-amber-300" id="aiQuotaText">কোটা: 0 / 25</div>
+            <button type="button" onclick="resetAiQuota()" class="text-[11px] underline exec-muted cursor-pointer">কোটা রিসেট</button>
+          </div>
+        </div>
+        <div id="aiChatBox" class="h-48 overflow-y-auto exec-subtle rounded-2xl p-3 space-y-2 text-xs sm:text-sm border border-teal-400/25">
+          <div class="p-2.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30">
+            <strong>জামান ভূমি সহকারী:</strong> জমি পরিমাপ, শতক/কাঠা/বিঘা, ৬৪ জেলার ম্যাপ, খতিয়ান/নামজারি বা ফারায়েজ বিষয়ে প্রশ্ন করুন।
+          </div>
+        </div>
+        <form onsubmit="handleAiAsk(event)" class="flex gap-2">
+          <input id="aiQuestionInput" type="text" required placeholder="প্রশ্ন লিখুন..." class="exec-input" />
+          <button type="submit" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-500 hover:to-teal-400 text-white text-xs sm:text-sm font-bold shrink-0 cursor-pointer shadow">পাঠান</button>
+        </form>
+      </div>
+
+      <!-- Dedicated Vibrant "অনলাইন জমির আবেদন রুম" -->
+      <div id="booking-room-section" class="lg:col-span-6 land-application-room rounded-3xl p-4 sm:p-6 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-pink-400/30 pb-2.5">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full bg-gradient-to-r from-pink-500/30 to-amber-500/30 text-amber-200 border border-pink-400/45 text-[11px] font-extrabold">
+              🚪 লাইভ আবেদন ডেস্ক • রুম নং ০১
+            </span>
+            <h2 class="text-lg sm:text-xl font-extrabold mt-1">অনলাইন জমির আবেদন রুম</h2>
+          </div>
+          <span class="text-[11px] font-extrabold px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">
+            ● তাৎক্ষণিক ট্র্যাকিং আইডি
+          </span>
+        </div>
+
+        <form onsubmit="submitBooking(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <input id="bName" type="text" required placeholder="আবেদনকারীর নাম *" class="exec-input" />
+          <input id="bPhone" type="text" required placeholder="মোবাইল নম্বর *" class="exec-input" />
+          <select id="bService" class="exec-input font-bold">
+            <option value="জমি পরিমাপ ও সীমানা নির্ধারণ">জমি পরিমাপ ও সীমানা নির্ধারণ</option>
+            <option value="মৌজা ম্যাপ ও স্কেচ">মৌজা ম্যাপ ও স্কেচ</option>
+            <option value="ফারায়েজ হিসাব">ফারায়েজ হিসাব</option>
+            <option value="খতিয়ান ও দলিল যাচাই">খতিয়ান ও দলিল যাচাই</option>
+          </select>
+          <input id="bLocation" type="text" required placeholder="মৌজা / উপজেলা / জেলা *" class="exec-input" />
+          <input id="bNotes" type="text" placeholder="দাগ, খতিয়ান বা নোট" class="sm:col-span-2 exec-input" />
+          <div class="sm:col-span-2 flex flex-wrap items-center justify-between gap-2 pt-1">
+            <span id="bookingConfirm" class="font-bold text-emerald-300"></span>
+            <button type="submit" class="quick-link-pill bg-gradient-to-r from-emerald-600 via-teal-600 to-cyan-600 text-white px-5 py-2.5">
+              ✓ আবেদন জমা দিন
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Application Tracker, Payment & Verification Guide -->
+    <section id="tracker-payment-section" data-group="records" class="no-print grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-6 tracker-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg font-extrabold">🔎 আবেদন অগ্রগতি ট্র্যাকার</h2>
+          <input id="trackerFilter" type="text" oninput="renderTracker()" placeholder="আইডি বা নাম খুঁজুন..." class="exec-input !w-48 text-xs" />
+        </div>
+        <div id="trackerList" class="space-y-2 max-h-56 overflow-y-auto pr-1 text-xs"></div>
+      </div>
+
+      <div class="lg:col-span-6 payment-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg font-extrabold">💳 অনলাইন পেমেন্ট ও খতিয়ান/দলিল যাচাই গাইড</h2>
+        <div class="grid grid-cols-3 gap-2 text-xs">
+          <div class="exec-subtle rounded-xl p-2.5 border border-pink-400/35"><div class="font-extrabold text-pink-400">bKash</div><div class="font-bold mt-0.5">01740139931</div></div>
+          <div class="exec-subtle rounded-xl p-2.5 border border-orange-400/35"><div class="font-extrabold text-orange-400">Nagad</div><div class="font-bold mt-0.5">01740139931</div></div>
+          <div class="exec-subtle rounded-xl p-2.5 border border-purple-400/35"><div class="font-extrabold text-purple-300">Rocket/Bank</div><div class="font-bold mt-0.5">সুন্দরগঞ্জ</div></div>
+        </div>
+        <ul class="text-xs exec-muted space-y-1 list-disc pl-4">
+          <li>CS, SA, RS/BS খতিয়ানের ধারাবাহিকতা, দাগ ও অংশ যাচাই করুন।</li>
+          <li>বায়া দলিল, ৪ দিকের চৌহদ্দি ও হালনাগাদ ভূমি উন্নয়ন কর দাখিলা মিলিয়ে নিন।</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Customer Reviews & Photo/Video Gallery -->
+    <section id="gallery-reviews-section" data-group="media" class="no-print grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 gallery-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg font-extrabold">🖼️ ছবি ও ভিডিও গ্যালারি</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="exec-subtle rounded-2xl overflow-hidden border border-violet-400/30">
+            <img src="https://placehold.co/600x280/0f294a/fbbf24?text=Land+Survey+%26+Boundary" onerror="this.onerror=null;this.src='https://placehold.co/600x280/0f294a/ffffff?text=Survey';" alt="সরেজমিন জমি জরিপ" class="w-full h-32 object-cover" />
+            <div class="p-2.5 text-xs font-bold">সরেজমিন জমি পরিমাপ ও সীমানা নির্ধারণ</div>
+          </div>
+          <div class="exec-subtle rounded-2xl overflow-hidden border border-sky-400/30">
+            <img src="https://placehold.co/600x280/1e293b/fde68a?text=64+District+Mouza+Map" onerror="this.onerror=null;this.src='https://placehold.co/600x280/1e293b/ffffff?text=Map';" alt="মৌজা ম্যাপ ও স্কেচ" class="w-full h-32 object-cover" />
+            <div class="p-2.5 text-xs font-bold">মৌজা ম্যাপ ও চার বাহুর নকশা</div>
+          </div>
+        </div>
+        <div class="exec-subtle rounded-2xl p-3 flex flex-wrap items-center justify-between gap-2 text-xs border border-blue-400/30">
+          <span>🎥 জরিপ ও পরামর্শ ভিডিও আপডেট</span>
+          <a href="https://www.facebook.com/share/1CMjD278zW/" target="_blank" rel="noopener noreferrer" class="quick-link-pill bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+            ▶ ফেসবুকে দেখুন
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 reviews-vibrant-card rounded-3xl p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg font-extrabold">⭐ গ্রাহকের রিভিউ</h2>
+        <div id="reviewsBox" class="space-y-2 max-h-40 overflow-y-auto pr-1 text-xs"></div>
+        <form onsubmit="addReview(event)" class="space-y-2 text-xs pt-2 border-t border-current/15">
+          <div class="grid grid-cols-3 gap-2">
+            <input id="revAuthor" type="text" required placeholder="আপনার নাম" class="col-span-2 exec-input" />
+            <select id="revRating" class="exec-input font-bold">
+              <option value="5">★★★★★ (5)</option>
+              <option value="4">★★★★☆ (4)</option>
+              <option value="3">★★★☆☆ (3)</option>
+            </select>
+          </div>
+          <div class="flex gap-2">
+            <input id="revText" type="text" required placeholder="রিভিউ লিখুন..." class="exec-input" />
+            <button type="submit" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-extrabold cursor-pointer shadow">দিন</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Executive Footer -->
+    <footer class="no-print exec-card rounded-3xl p-4 text-center text-xs space-y-1 border-amber-400/30">
+      <div class="font-extrabold">জামান সার্ভে এন্ড কনসালটেন্সি • প্রোপ্রাইটর: মোঃ মিজানুজ্জামান মিয়া</div>
+      <div class="exec-muted">রেজি নং: ৩০২৪০১৪০৮১ | 3024014081 • সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা • মোবাইল: 01740139931 (০১৭৪০১৩৯৯৩১)</div>
+    </footer>
+  </main>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="no-print exec-card fixed bottom-0 left-0 right-0 z-40 border-x-0 border-b-0 px-3 py-2 flex gap-2 sm:hidden">
+    <a href="tel:01740139931" class="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 text-white text-xs font-extrabold text-center no-underline">📞 কল করুন</a>
+    <button type="button" onclick="jumpToAndPrintA4('land')" class="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 text-xs font-extrabold cursor-pointer">🖨️ A4 প্রিন্ট</button>
+    <button type="button" onclick="jumpToAndPrintA4('faraiz')" class="flex-1 py-2.5 rounded-xl bg-gradient-to-r from-emerald-400 to-teal-300 text-slate-950 text-xs font-extrabold cursor-pointer">🖨️ ফারায়েজ</button>
+  </div>
+
+  <!-- Admin Panel Modal (Passcode: zsc2026) -->
+  <div id="adminModal" class="no-print hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-3 sm:p-6">
+    <div class="exec-card rounded-3xl w-full max-w-4xl max-h-[90vh] overflow-y-auto p-4 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-current/15 pb-3">
+        <div>
+          <h2 class="text-lg font-extrabold">🔐 অ্যাডমিন প্যানেল (zsc2026)</h2>
+          <p class="text-xs exec-muted">যোগ, এডিট, ডিলিট, স্ন্যাপশট সেভ/রিস্টোর ও .json/.html এক্সপোর্ট</p>
+        </div>
+        <button type="button" onclick="closeAdminModal()" class="px-3 py-1.5 rounded-xl bg-rose-600 text-white text-xs font-bold cursor-pointer">✕ বন্ধ</button>
+      </div>
+
+      <div id="adminGate" class="max-w-sm mx-auto py-6 space-y-3 text-xs">
+        <label class="block font-bold">পাসকোড লিখুন (zsc2026)</label>
+        <div class="flex gap-2">
+          <input id="adminPassInput" type="password" placeholder="zsc2026" class="exec-input" />
+          <button type="button" onclick="unlockAdmin()" class="px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-extrabold cursor-pointer">খুলুন</button>
+        </div>
+      </div>
+
+      <div id="adminBody" class="hidden space-y-4 text-xs">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="saveSnapshot()" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white font-bold cursor-pointer">স্ন্যাপশট সেভ</button>
+          <button type="button" onclick="restoreSnapshot()" class="px-3 py-1.5 rounded-xl bg-slate-700 text-white font-bold cursor-pointer">স্ন্যাপশট রিস্টোর</button>
+          <button type="button" onclick="exportJson()" class="px-3 py-1.5 rounded-xl bg-emerald-600 text-white font-bold cursor-pointer">⬇ .json এক্সপোর্ট</button>
+          <button type="button" onclick="exportHtml()" class="px-3 py-1.5 rounded-xl bg-amber-500 text-slate-950 font-extrabold cursor-pointer">⬇ .html এক্সপোর্ট</button>
+        </div>
+
+        <form onsubmit="saveAdminApp(event)" class="grid grid-cols-1 sm:grid-cols-4 gap-2.5 exec-subtle p-3 rounded-2xl">
+          <input id="admEditId" type="hidden" />
+          <input id="admName" type="text" required placeholder="গ্রাহকের নাম *" class="exec-input" />
+          <input id="admPhone" type="text" required placeholder="মোবাইল *" class="exec-input" />
+          <input id="admService" type="text" required placeholder="সেবা *" class="exec-input" />
+          <select id="admStatus" class="exec-input font-bold">
+            <option value="আবেদন গৃহীত">আবেদন গৃহীত</option>
+            <option value="সরেজমিন জরিপ নির্ধারিত">সরেজমিন জরিপ নির্ধারিত</option>
+            <option value="সম্পন্ন">সম্পন্ন</option>
+          </select>
+          <input id="admNotes" type="text" placeholder="মৌজা / দাগ / নোট" class="sm:col-span-3 exec-input" />
+          <button type="submit" class="px-4 py-2 rounded-xl bg-emerald-600 text-white font-extrabold cursor-pointer">সংরক্ষণ</button>
+        </form>
+
+        <div class="overflow-x-auto border border-current/15 rounded-2xl">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-slate-900 text-white">
+              <tr>
+                <th class="p-2">আইডি</th>
+                <th class="p-2">নাম ও ফোন</th>
+                <th class="p-2">সেবা ও নোট</th>
+                <th class="p-2">স্ট্যাটাস</th>
+                <th class="p-2 text-right">অ্যাকশন</th>
+              </tr>
+            </thead>
+            <tbody id="adminRows" class="divide-y divide-current/10"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const KEYS = {
+      APPS: 'zsc_exec_apps_v1',
+      REVIEWS: 'zsc_exec_reviews_v1',
+      CART: 'zsc_exec_cart_v1',
+      AI_USED: 'zsc_exec_ai_used_v1',
+      SNAP: 'zsc_exec_snap_v1',
+      LANG: 'zsc_exec_lang_v1'
+    };
+
+    const AI_QUOTA = 25;
+    let a4WatermarkOn = true;
+    let currentLang = localStorage.getItem(KEYS.LANG) || 'bn';
+
+    const SEED_APPS = [
+      { id: 'ZSC-1001', name: 'মোঃ সাইফুল ইসলাম', phone: '01711223344', service: 'জমি পরিমাপ ও সীমানা নির্ধারণ', status: 'সরেজমিন জরিপ নির্ধারিত', notes: 'সোনারায়, দাগ ১৪০৫' },
+      { id: 'ZSC-1002', name: 'মোছাঃ রোকসানা বেগম', phone: '01811556677', service: 'ফারায়েজ হিসাব', status: 'সম্পন্ন', notes: 'সুন্দরগঞ্জ, গাইবান্ধা' }
+    ];
+
+    const SEED_REVIEWS = [
+      { author: 'মোঃ আব্দুল হাকিম', rating: 5, text: 'খুবই নির্ভুল জমি জরিপ ও পরিচ্ছন্ন ১-পৃষ্ঠা A4 রিপোর্ট পেয়েছি।' },
+      { author: 'মোঃ জাহাঙ্গীর আলম', rating: 5, text: 'ফারায়েজ ও চার দিকের চৌহদ্দি স্কেচ সহজ ও নির্ভরযোগ্য।' }
+    ];
+
+    const BD_PORTALS = [
+      { name: 'ভূমি তথ্য বাতায়ন (Land Portal)', url: 'https://land.gov.bd/', desc: 'জাতীয় ভূমি তথ্য ও নাগরিক সেবা বাতায়ন।', tags: 'land ভূমি তথ্য' },
+      { name: 'ভূমি মন্ত্রণালয় (Ministry of Land)', url: 'https://minland.gov.bd/', desc: 'ভূমি মন্ত্রণালয়ের নীতিমালা ও বিজ্ঞপ্তি।', tags: 'minland মন্ত্রণালয়' },
+      { name: 'স্মার্ট ভূমি নকশা (Smart Bhumi Naksha)', url: 'https://map.land.gov.bd/', desc: 'অনলাইনে মৌজা ম্যাপ ও নকশা সেবা।', tags: 'map naksha মৌজা' },
+      { name: 'ভূমি রেকর্ড ও জরিপ অধিদপ্তর (DLRS)', url: 'https://dlrs.gov.bd/', desc: 'জরিপ, খতিয়ান ও মৌজা ম্যাপ অধিদপ্তর।', tags: 'dlrs জরিপ খতিয়ান' },
+      { name: 'অনলাইন মৌজা ম্যাপ (Settlement Map)', url: 'https://map.settlement.gov.bd/', desc: 'সেটেলমেন্ট ও মৌজা ম্যাপ যাচাই।', tags: 'settlement মৌজা ম্যাপ' },
+      { name: 'ভূমি উন্নয়ন কর (LD Tax)', url: 'https://www.ldtax.gov.bd/', desc: 'অনলাইনে ভূমি উন্নয়ন কর ও দাখিলা।', tags: 'ldtax কর খাজনা' }
+    ];
+
+    const DIVISIONS_64 = {
+      'রংপুর': ['গাইবান্ধা', 'রংপুর', 'দিনাজপুর', 'কুড়িগ্রাম', 'লালমনিরহাট', 'নীলফামারী', 'পঞ্চগড়', 'ঠাকুরগাঁও'],
+      'রাজশাহী': ['বগুড়া', 'রাজশাহী', 'নাটোর', 'পাবনা', 'সিরাজগঞ্জ', 'নওগাঁ', 'চাঁপাইনবাবগঞ্জ', 'জয়পুরহাট'],
+      'ঢাকা': ['ঢাকা', 'গাজীপুর', 'নারায়ণগঞ্জ', 'নরসিংদী', 'টাঙ্গাইল', 'কিশোরগঞ্জ', 'মানিকগঞ্জ', 'মুন্সীগঞ্জ', 'ফরিদপুর', 'মাদারীপুর', 'রাজবাড়ী', 'শরীয়তপুর', 'গোপালগঞ্জ'],
+      'চট্টগ্রাম': ['চট্টগ্রাম', 'কক্সবাজার', 'কুমিল্লা', 'ব্রাহ্মণবাড়িয়া', 'চাঁদপুর', 'ফেনী', 'লক্ষ্মীপুর', 'নোয়াখালী', 'খাগড়াছড়ি', 'রাঙ্গামাটি', 'বান্দরবান'],
+      'খুলনা': ['খুলনা', 'যশোর', 'সাতক্ষীরা', 'বাগেরহাট', 'ঝিনাইদহ', 'মাগুরা', 'নড়াইল', 'কুষ্টিয়া', 'চুয়াডাঙ্গা', 'মেহেরপুর'],
+      'সিলেট': ['সিলেট', 'মৌলভীবাজার', 'হবিগঞ্জ', 'সুনামগঞ্জ'],
+      'বরিশাল': ['বরিশাল', 'ভোলা', 'পটুয়াখালী', 'বরগুনা', 'ঝালকাঠি', 'পিরোজপুর'],
+      'ময়মনসিংহ': ['ময়মনসিংহ', 'জামালপুর', 'নেত্রকোণা', 'শেরপুর']
+    };
+
+    function readJson(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch (_) {
+        return fallback;
+      }
+    }
+
+    function writeJson(key, val) {
+      try {
+        localStorage.setItem(key, JSON.stringify(val));
+      } catch (_) {}
+    }
+
+    function esc(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function toast(msg) {
+      const box = document.getElementById('toastBox');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(window.__toastT);
+      window.__toastT = setTimeout(() => box.classList.add('hidden'), 2800);
+    }
+
+    function changeTheme(themeName) {
+      document.documentElement.setAttribute('data-theme', themeName);
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'bn' ? 'en' : 'bn';
+      localStorage.setItem(KEYS.LANG, currentLang);
+      applyLang();
+      toast(currentLang === 'bn' ? 'বাংলা ভাষা চালু হয়েছে' : 'English mode enabled');
+    }
+
+    function applyLang() {
+      const dict = currentLang === 'en'
+        ? {
+            brandName: 'Zaman Survey & Consultancy',
+            heroTitle: 'Accurate Land Survey, Hanafi Faraid, 64-District Maps & 1-Page A4 Report'
+          }
+        : {
+            brandName: 'জামান সার্ভে এন্ড কনসালটেন্সি',
+            heroTitle: 'নির্ভুল ভূমি জরিপ, হানাফি ফারায়েজ হিসাব, ৬৪ জেলার ম্যাপ ও ১-পৃষ্ঠা A4 রিপোর্ট'
+          };
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const k = el.getAttribute('data-i18n');
+        if (dict[k]) el.textContent = dict[k];
+      });
+    }
+
+    function switchWorkspaceTab(tab) {
+      document.querySelectorAll('.tab-pill').forEach((btn) => {
+        btn.classList.toggle('active', btn.getAttribute('data-tab') === tab);
+      });
+      document.querySelectorAll('[data-group]').forEach((grp) => {
+        const g = grp.getAttribute('data-group');
+        if (tab === 'all') {
+          grp.classList.remove('hidden');
+        } else {
+          grp.classList.toggle('hidden', g !== tab);
+        }
+      });
+    }
+
+    function goHomeTop() {
+      switchWorkspaceTab('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      toast('হোম ভিউতে ফিরে এসেছেন');
+    }
+
+    function jumpToSection(selector) {
+      switchWorkspaceTab('all');
+      const el = document.querySelector(selector);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function toggleThreeDotMenu(ev) {
+      if (ev) ev.stopPropagation();
+      const pop = document.getElementById('threeDotDropdown');
+      const btn = document.getElementById('threeDotBtn');
+      if (!pop || !btn) return;
+      const willOpen = pop.classList.contains('hidden');
+      pop.classList.toggle('hidden', !willOpen);
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    }
+
+    function closeThreeDotMenu() {
+      const pop = document.getElementById('threeDotDropdown');
+      const btn = document.getElementById('threeDotBtn');
+      if (pop) pop.classList.add('hidden');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+
+    document.addEventListener('click', (e) => {
+      const wrapper = document.getElementById('threeDotMenuWrapper');
+      if (wrapper && !wrapper.contains(e.target)) {
+        closeThreeDotMenu();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeThreeDotMenu();
+      }
+    });
+
+    function clearPrintModeClasses() {
+      document.body.classList.remove('print-faraiz-only', 'print-land-only');
+    }
+
+    function printSpecificSheet(mode) {
+      clearPrintModeClasses();
+      calculateFaraid();
+      syncReport();
+      if (mode === 'faraiz') {
+        document.body.classList.add('print-faraiz-only');
+      } else if (mode === 'land') {
+        document.body.classList.add('print-land-only');
+      }
+      setTimeout(() => {
+        try {
+          window.print();
+        } catch (_) {
+          toast('প্রিন্ট ডায়ালগ খোলা যায়নি; ব্রাউজার মেনু থেকে Print নির্বাচন করুন।');
+        }
+        setTimeout(clearPrintModeClasses, 500);
+      }, 120);
+    }
+
+    function jumpToAndPrintA4(mode = 'land') {
+      switchWorkspaceTab('all');
+      calculateFaraid();
+      syncReport();
+      const targetId = mode === 'faraiz' ? 'faraiz-a4-section' : 'step-5';
+      const target = document.getElementById(targetId);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      setTimeout(() => {
+        printSpecificSheet(mode);
+      }, 220);
+    }
+
+    window.addEventListener('afterprint', clearPrintModeClasses);
+
+    /* All-Over Company Watermark for both #a4Sheet and #faraizA4Sheet */
+    function updateA4Watermark() {
+      const density = Number(document.getElementById('wmDensityRange').value) || 3;
+      const opacity = Number(document.getElementById('wmOpacityRange').value) || 8;
+      const gapMap = { 1: 190, 2: 150, 3: 124, 4: 98, 5: 78 };
+      const gap = gapMap[density] || 124;
+
+      document.getElementById('wmOpacityLabel').textContent = `${opacity}%`;
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="${gap}" height="${gap}" viewBox="0 0 ${gap} ${gap}">
+          <g transform="translate(${gap / 2}, ${gap / 2}) rotate(-26)">
+            <text x="0" y="-3" text-anchor="middle" font-family="Noto Sans Bengali, Hind Siliguri, sans-serif" font-size="10.5" font-weight="700" fill="#0f294a">
+              জামান সার্ভে এন্ড কনসালটেন্সি
+            </text>
+            <text x="0" y="10" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" font-weight="700" fill="#b45309">
+              REG: 3024014081
+            </text>
+          </g>
+        </svg>
+      `.trim();
+      const bgUrl = `url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`;
+
+      ['a4WatermarkLayer', 'faraizWatermarkLayer'].forEach((id) => {
+        const layer = document.getElementById(id);
+        if (!layer) return;
+        layer.style.setProperty('--watermark-gap', `${gap}px`);
+        layer.style.setProperty('--watermark-opacity', (opacity / 100).toFixed(2));
+        layer.style.backgroundImage = bgUrl;
+      });
+    }
+
+    function toggleA4Watermark() {
+      a4WatermarkOn = !a4WatermarkOn;
+      ['a4Sheet', 'faraizA4Sheet'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.classList.toggle('watermark-off', !a4WatermarkOn);
+      });
+      const label = a4WatermarkOn ? 'জলছাপ: চালু' : 'জলছাপ: বন্ধ';
+      const b1 = document.getElementById('wmToggleBtn');
+      const b2 = document.getElementById('faraizWmToggleBtn');
+      if (b1) b1.textContent = label;
+      if (b2) b2.textContent = label;
+    }
+
+    /* Step 2: Unit Converter */
+    function updateConverter() {
+      const val = Math.max(0, Number(document.getElementById('convVal').value) || 0);
+      const unit = document.getElementById('convUnit').value;
+      let shotok = val;
+      if (unit === 'katha') shotok = val * 1.65;
+      else if (unit === 'bigha') shotok = val * 33;
+      else if (unit === 'acre') shotok = val * 100;
+      else if (unit === 'sqft') shotok = val / 435.6;
+
+      const list = [
+        ['শতক', shotok.toFixed(3)],
+        ['কাঠা', (shotok / 1.65).toFixed(4)],
+        ['বিঘা', (shotok / 33).toFixed(4)],
+        ['একর', (shotok / 100).toFixed(4)],
+        ['বর্গফুট', (shotok * 435.6).toFixed(2)]
+      ];
+      document.getElementById('converterCards').innerHTML = list
+        .map(([l, v]) => `<div class="exec-subtle rounded-xl p-2.5 border border-purple-400/25"><div class="text-[11px] exec-muted">${l}</div><div class="font-extrabold text-sm mt-0.5">${v}</div></div>`)
+        .join('');
+    }
+
+    /* Step 3: Hanafi Faraid Calculator (Shares in Shotok & Katha + Syncs Faraiz A4 Sheet) */
+    function calculateFaraid() {
+      const total = Math.max(0, Number(document.getElementById('faraizLand').value) || 0);
+      const deceased = document.getElementById('faraizDeceased').value;
+      const hasSpouse = Number(document.getElementById('faraizSpouse').value) === 1;
+      const sons = Math.max(0, Math.floor(Number(document.getElementById('faraizSons').value) || 0));
+      const daughters = Math.max(0, Math.floor(Number(document.getElementById('faraizDaughters').value) || 0));
+      const hasMother = Number(document.getElementById('faraizMother').value) === 1;
+
+      const hasChild = sons + daughters > 0;
+      let rem = 1;
+      const items = [];
+      const rows = [];
+      let distributedShotok = 0;
+
+      if (hasSpouse) {
+        const share = deceased === 'male' ? (hasChild ? 1 / 8 : 1 / 4) : (hasChild ? 1 / 4 : 1 / 2);
+        const fractionLabel = deceased === 'male' ? (hasChild ? '১/৮ (১২.৫০%)' : '১/৪ (২৫.০০%)') : (hasChild ? '১/৪ (২৫.০০%)' : '১/২ (৫০.০০%)');
+        const heirName = deceased === 'male' ? 'স্ত্রী (১ জন)' : 'স্বামী (১ জন)';
+        rem -= share;
+        const sVal = total * share;
+        distributedShotok += sVal;
+        items.push(`${deceased === 'male' ? 'স্ত্রী' : 'স্বামী'}: ${sVal.toFixed(3)} শতক (${(sVal / 1.65).toFixed(3)} কাঠা)`);
+        rows.push({
+          heir: heirName,
+          shareText: fractionLabel,
+          shotok: sVal,
+          katha: sVal / 1.65
+        });
+      }
+
+      if (hasMother) {
+        const share = Math.min(rem, hasChild ? 1 / 6 : 1 / 3);
+        const fractionLabel = hasChild ? '১/৬ (১৬.৬৭%)' : '১/৩ (৩৩.৩৩%)';
+        rem -= share;
+        const sVal = total * share;
+        distributedShotok += sVal;
+        items.push(`মা: ${sVal.toFixed(3)} শতক (${(sVal / 1.65).toFixed(3)} কাঠা)`);
+        rows.push({
+          heir: 'মা (১ জন)',
+          shareText: fractionLabel,
+          shotok: sVal,
+          katha: sVal / 1.65
+        });
+      }
+
+      if (sons > 0) {
+        const unit = rem / (sons * 2 + daughters);
+        const boyFrac = unit * 2;
+        const boyEach = total * boyFrac;
+        const boyPct = (boyFrac * 100).toFixed(2);
+        distributedShotok += boyEach * sons;
+        items.push(`ছেলে (${sons} জন): ${boyEach.toFixed(3)} শতক (${(boyEach / 1.65).toFixed(3)} কাঠা) / জন`);
+        rows.push({
+          heir: `ছেলে (${sons} জন × প্রতিজন)`,
+          shareText: `${boyPct}% / জন`,
+          shotok: boyEach,
+          katha: boyEach / 1.65
+        });
+        if (daughters > 0) {
+          const girlFrac = unit;
+          const girlEach = total * girlFrac;
+          const girlPct = (girlFrac * 100).toFixed(2);
+          distributedShotok += girlEach * daughters;
+          items.push(`মেয়ে (${daughters} জন): ${girlEach.toFixed(3)} শতক (${(girlEach / 1.65).toFixed(3)} কাঠা) / জন`);
+          rows.push({
+            heir: `মেয়ে (${daughters} জন × প্রতিজন)`,
+            shareText: `${girlPct}% / জন`,
+            shotok: girlEach,
+            katha: girlEach / 1.65
+          });
+        }
+      } else if (daughters > 0) {
+        const eachFrac = daughters === 1 ? rem * 0.5 : (rem * (2 / 3)) / daughters;
+        const dVal = total * eachFrac;
+        const labelFrac = daughters === 1 ? '১/২ (৫০.০০%)' : `২/৩ ÷ ${daughters} (${(eachFrac * 100).toFixed(2)}%)`;
+        distributedShotok += dVal * daughters;
+        items.push(`মেয়ে (${daughters} জন): ${dVal.toFixed(3)} শতক (${(dVal / 1.65).toFixed(3)} কাঠা) / জন`);
+        rows.push({
+          heir: `মেয়ে (${daughters} জন × প্রতিজন)`,
+          shareText: labelFrac,
+          shotok: dVal,
+          katha: dVal / 1.65
+        });
+      } else if (rem > 0.0001) {
+        const rVal = total * rem;
+        distributedShotok += rVal;
+        items.push(`অবশিষ্ট: ${rVal.toFixed(3)} শতক (${(rVal / 1.65).toFixed(3)} কাঠা)`);
+        rows.push({
+          heir: 'অবশিষ্ট অংশ (রদ্ / আসাবা)',
+          shareText: `${(rem * 100).toFixed(2)}%`,
+          shotok: rVal,
+          katha: rVal / 1.65
+        });
+      }
+
+      document.getElementById('faraidResultBox').innerHTML = items
+        .map((line) => `<div class="font-bold">• ${esc(line)}</div>`)
+        .join('');
+
+      syncFaraizA4Sheet(total, deceased, rows, distributedShotok);
+    }
+
+    function syncFaraizA4Sheet(totalShotok, deceased, rows, distributedShotok) {
+      const rNo = document.getElementById('rNo')?.value.trim() || 'ZSC-2026-101';
+      const rDate = document.getElementById('rDate')?.value || '--';
+      const rClient = document.getElementById('rClient')?.value.trim() || 'মোঃ আব্দুল হাকিম';
+      const rMouza = document.getElementById('rMouza')?.value.trim() || 'সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা';
+      const rKhatian = document.getElementById('rKhatianNo')?.value.trim() || 'RS-৩১২';
+      const rDag = document.getElementById('rDagNo')?.value.trim() || '১৪০৫';
+
+      const elNo = document.getElementById('fa4No');
+      if (elNo) elNo.textContent = rNo;
+      const elDate = document.getElementById('fa4Date');
+      if (elDate) elDate.textContent = rDate;
+      const elClient = document.getElementById('fa4Client');
+      if (elClient) elClient.textContent = rClient;
+      const elDeceased = document.getElementById('fa4Deceased');
+      if (elDeceased) elDeceased.textContent = deceased === 'male' ? 'পুরুষ' : 'মহিলা';
+      const elMouza = document.getElementById('fa4Mouza');
+      if (elMouza) elMouza.textContent = rMouza;
+      const elKhatian = document.getElementById('fa4Khatian');
+      if (elKhatian) elKhatian.textContent = rKhatian;
+      const elDag = document.getElementById('fa4Dag');
+      if (elDag) elDag.textContent = rDag;
+
+      const totalKatha = totalShotok / 1.65;
+      const elTotalS = document.getElementById('fa4TotalShotok');
+      if (elTotalS) elTotalS.textContent = `${totalShotok.toFixed(3)} শতক`;
+      const elTotalK = document.getElementById('fa4TotalKatha');
+      if (elTotalK) elTotalK.textContent = `${totalKatha.toFixed(4)} কাঠা`;
+
+      const tbody = document.getElementById('fa4TableBody');
+      if (tbody) {
+        tbody.innerHTML = rows.length
+          ? rows
+              .map(
+                (r) => `<tr>
+                  <td class="border border-slate-800 px-2 py-1 font-bold">${esc(r.heir)}</td>
+                  <td class="border border-slate-800 px-2 py-1 text-center font-extrabold">${esc(r.shareText)}</td>
+                  <td class="border border-slate-800 px-2 py-1 text-right font-extrabold">${r.shotok.toFixed(3)} শতক</td>
+                  <td class="border border-slate-800 px-2 py-1 text-right font-bold">${r.katha.toFixed(3)} কাঠা</td>
+                </tr>`
+              )
+              .join('')
+          : `<tr><td colspan="4" class="border border-slate-800 px-2 py-2 text-center font-bold text-slate-600">ওয়ারিশ তথ্য নির্বাচন করুন</td></tr>`;
+      }
+
+      const sumS = document.getElementById('fa4SumShotok');
+      if (sumS) sumS.textContent = `${distributedShotok.toFixed(3)} শতক`;
+      const sumK = document.getElementById('fa4SumKatha');
+      if (sumK) sumK.textContent = `${(distributedShotok / 1.65).toFixed(3)} কাঠা`;
+
+      drawQrToSvg('fa4QrSvg', `ZSC-FARAIZ|${rNo}|${rClient}|${totalShotok.toFixed(2)}|3024014081`);
+    }
+
+    /* Deterministic QR SVG Renderer */
+    function drawQrToSvg(svgId, seed) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      let h = 2166136261;
+      for (let i = 0; i < seed.length; i++) {
+        h ^= seed.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      let rects = '';
+      for (let r = 0; r < 9; r++) {
+        for (let c = 0; c < 9; c++) {
+          const finder = (r < 3 && c < 3) || (r < 3 && c >= 6) || (r >= 6 && c < 3);
+          const bit = ((h >>> ((r * 9 + c) % 24)) ^ (r * 5 + c * 11)) & 1;
+          if (finder || bit === 1) {
+            rects += `<rect x="${c * 7}" y="${r * 7}" width="6" height="6" fill="#0f172a" />`;
+          }
+        }
+      }
+      svg.innerHTML = rects;
+    }
+
+    /* Sync Live Sketch & Both Single-Page A4 Sheets */
+    function syncReport() {
+      const rNo = document.getElementById('rNo').value.trim() || 'ZSC-2026-101';
+      const rDate = document.getElementById('rDate').value || '--';
+      const rClient = document.getElementById('rClient').value.trim() || '---';
+      const rPhone = document.getElementById('rPhone').value.trim() || '---';
+      const rMouza = document.getElementById('rMouza').value.trim() || '---';
+      const rKhatian = document.getElementById('rKhatianNo').value.trim() || '---';
+      const rDag = document.getElementById('rDagNo').value.trim() || '---';
+      const rOwner = document.getElementById('rOwner').value.trim() || '---';
+
+      const n = Math.max(0, Number(document.getElementById('sideNorth').value) || 0);
+      const s = Math.max(0, Number(document.getElementById('sideSouth').value) || 0);
+      const e = Math.max(0, Number(document.getElementById('sideEast').value) || 0);
+      const w = Math.max(0, Number(document.getElementById('sideWest').value) || 0);
+
+      const bN = document.getElementById('boundNorth').value.trim() || '---';
+      const bS = document.getElementById('boundSouth').value.trim() || '---';
+      const bE = document.getElementById('boundEast').value.trim() || '---';
+      const bW = document.getElementById('boundWest').value.trim() || '---';
+
+      const avgL = (n + s) / 2;
+      const avgW = (e + w) / 2;
+      const shotok = (avgL * avgW) / 435.6;
+
+      document.getElementById('a4No').textContent = rNo;
+      document.getElementById('a4Date').textContent = rDate;
+      document.getElementById('a4Client').textContent = rClient;
+      document.getElementById('a4Phone').textContent = rPhone;
+      document.getElementById('a4Mouza').textContent = rMouza;
+      document.getElementById('a4Owner').textContent = rOwner;
+      document.getElementById('a4Khatian').textContent = rKhatian;
+      document.getElementById('a4Dag').textContent = rDag;
+
+      document.getElementById('a4AvgL').textContent = `${avgL.toFixed(2)} ফুট`;
+      document.getElementById('a4AvgW').textContent = `${avgW.toFixed(2)} ফুট`;
+      document.getElementById('a4Total').textContent = `${shotok.toFixed(2)} শতক`;
+
+      document.getElementById('a4BN').textContent = bN;
+      document.getElementById('a4BS').textContent = bS;
+      document.getElementById('a4BE').textContent = bE;
+      document.getElementById('a4BW').textContent = bW;
+
+      document.getElementById('a4SvgN').textContent = `উত্তর: ${n} ফুট`;
+      document.getElementById('a4SvgS').textContent = `দক্ষিণ: ${s} ফুট`;
+      document.getElementById('a4SvgW').textContent = `পশ্চিম: ${w} ফুঃ`;
+      document.getElementById('a4SvgE').textContent = `পূর্ব: ${e} ফুঃ`;
+      document.getElementById('a4SvgArea').textContent = `মোট জমি: ${shotok.toFixed(2)} শতক`;
+
+      document.getElementById('liveSvgN').textContent = `উত্তর: ${n} ফুট (${bN})`;
+      document.getElementById('liveSvgS').textContent = `দক্ষিণ: ${s} ফুট (${bS})`;
+      document.getElementById('liveSvgW').textContent = `পশ্চিম: ${w} ফুঃ`;
+      document.getElementById('liveSvgE').textContent = `পূর্ব: ${e} ফুঃ`;
+      document.getElementById('liveSvgArea').textContent = `মোট জমি: ${shotok.toFixed(2)} শতক`;
+
+      drawQrToSvg('a4QrSvg', `ZSC|${rNo}|${rClient}|${shotok.toFixed(2)}|3024014081`);
+
+      const fa4No = document.getElementById('fa4No');
+      if (fa4No) fa4No.textContent = rNo;
+      const fa4Date = document.getElementById('fa4Date');
+      if (fa4Date) fa4Date.textContent = rDate;
+      const fa4Client = document.getElementById('fa4Client');
+      if (fa4Client) fa4Client.textContent = rClient;
+      const fa4Mouza = document.getElementById('fa4Mouza');
+      if (fa4Mouza) fa4Mouza.textContent = rMouza;
+      const fa4Khatian = document.getElementById('fa4Khatian');
+      if (fa4Khatian) fa4Khatian.textContent = rKhatian;
+      const fa4Dag = document.getElementById('fa4Dag');
+      if (fa4Dag) fa4Dag.textContent = rDag;
+      const fLand = Math.max(0, Number(document.getElementById('faraizLand')?.value) || 0);
+      drawQrToSvg('fa4QrSvg', `ZSC-FARAIZ|${rNo}|${rClient}|${fLand.toFixed(2)}|3024014081`);
+    }
+
+    /* BD Land Portals */
+    function renderPortals() {
+      const q = (document.getElementById('portalSearch').value || '').trim().toLowerCase();
+      const items = q
+        ? BD_PORTALS.filter((p) => p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q) || p.tags.toLowerCase().includes(q))
+        : BD_PORTALS;
+      document.getElementById('portalList').innerHTML = items
+        .map(
+          (p) => `<a href="${p.url}" target="_blank" rel="noopener noreferrer" class="block p-2.5 rounded-xl exec-subtle hover:border-amber-400 no-underline">
+            <div class="flex justify-between font-bold text-xs sm:text-sm"><span>${esc(p.name)}</span><span class="text-amber-400">খুলুন ↗</span></div>
+            <div class="text-[11px] exec-muted mt-0.5">${esc(p.desc)}</div>
+          </a>`
+        )
+        .join('');
+    }
+
+    /* 8 Divisions & 64 Districts Map Cart */
+    function populateDivisions() {
+      const divEl = document.getElementById('divSelect');
+      divEl.innerHTML = Object.keys(DIVISIONS_64).map((d) => `<option value="${esc(d)}">${esc(d)}</option>`).join('');
+      divEl.value = 'রংপুর';
+      populateDistricts();
+    }
+
+    function populateDistricts() {
+      const d = document.getElementById('divSelect').value;
+      const distEl = document.getElementById('distSelect');
+      const list = DIVISIONS_64[d] || [];
+      distEl.innerHTML = list.map((x) => `<option value="${esc(x)}">${esc(x)}</option>`).join('');
+      if (d === 'রংপুর' && list.includes('গাইবান্ধা')) distEl.value = 'গাইবান্ধা';
+    }
+
+    function getCart() {
+      return readJson(KEYS.CART, []);
+    }
+
+    function addMapToCart() {
+      const div = document.getElementById('divSelect').value;
+      const dist = document.getElementById('distSelect').value;
+      const [type, priceStr] = document.getElementById('mapTypeSelect').value.split('|');
+      const cart = getCart();
+      cart.push({ id: Date.now().toString(36), div, dist, type, price: Number(priceStr) || 1200 });
+      writeJson(KEYS.CART, cart);
+      renderCart();
+      toast(`${dist} ম্যাপ কার্টে যুক্ত হয়েছে`);
+    }
+
+    function removeCartItem(id) {
+      writeJson(KEYS.CART, getCart().filter((i) => i.id !== id));
+      renderCart();
+    }
+
+    function clearCart() {
+      writeJson(KEYS.CART, []);
+      renderCart();
+    }
+
+    function renderCart() {
+      const cart = getCart();
+      const box = document.getElementById('cartItemsBox');
+      const slip = document.getElementById('orderSlipBox');
+      if (!cart.length) {
+        box.innerHTML = '<div class="exec-muted">কার্টে কোনো ম্যাপ নেই।</div>';
+        slip.innerHTML = '<span>মোট: ৳০</span><span>মোবাইল: 01740139931</span>';
+        return;
+      }
+      const total = cart.reduce((s, i) => s + i.price, 0);
+      box.innerHTML = cart
+        .map(
+          (i, idx) => `<div class="flex items-center justify-between exec-card rounded-lg px-2.5 py-1.5">
+            <span>${idx + 1}. <strong>${esc(i.dist)}</strong> (${esc(i.div)}) — ${esc(i.type)}</span>
+            <span class="flex items-center gap-2 font-bold">৳${i.price} <button type="button" onclick="removeCartItem('${i.id}')" class="text-rose-400 cursor-pointer">✕</button></span>
+          </div>`
+        )
+        .join('');
+      slip.innerHTML = `<span>মোট ম্যাপ: ${cart.length}টি • সর্বমোট: ৳${total.toLocaleString()}</span><span>স্লিপ: ZSC-MAP-${total}</span>`;
+    }
+
+    /* Free & Rate-Limited AI Assistant ("জামান ভূমি সহকারী") */
+    function getAiUsed() {
+      return Number(localStorage.getItem(KEYS.AI_USED) || 0);
+    }
+
+    function updateAiQuotaLabel() {
+      document.getElementById('aiQuotaText').textContent = `কোটা: ${getAiUsed()} / ${AI_QUOTA}`;
+    }
+
+    function resetAiQuota() {
+      localStorage.setItem(KEYS.AI_USED, '0');
+      updateAiQuotaLabel();
+      toast('AI কোটা রিসেট হয়েছে');
+    }
+
+    function localBhumiAnswer(q) {
+      const s = q.toLowerCase();
+      if (s.includes('শতক') || s.includes('বর্গফুট') || s.includes('কাঠা') || s.includes('বিঘা')) {
+        return '১ শতক = ৪৩৫.৬ বর্গফুট • ১ কাঠা = ১৬৫০ বর্গফুট • ২০ কাঠা = ১ বিঘা • ১০০ শতক = ১ একর।';
+      }
+      if (s.includes('নামজারি') || s.includes('খতিয়ান') || s.includes('দলিল')) {
+        return 'খতিয়ান, বায়া দলিল, চৌহদ্দি, NID ও ভূমি উন্নয়ন কর দাখিলা মিলিয়ে নামজারি ও জরিপ যাচাই করা উচিত।';
+      }
+      if (s.includes('ফারায়েজ') || s.includes('স্ত্রী') || s.includes('ছেলে')) {
+        return 'হানাফি ফারায়েজে সন্তান থাকলে স্ত্রী ১/৮ অংশ পান এবং অবশিষ্ট অংশে ছেলে মেয়ের দ্বিগুণ অংশ পান।';
+      }
+      return 'জামান সার্ভে এন্ড কনসালটেন্সি (সোনারায়, সুন্দরগঞ্জ, গাইবান্ধা • মোবাইল: 01740139931) থেকে নির্ভুল জরিপ ও পরামর্শ নিন।';
+    }
+
+    function handleAiAsk(e) {
+      e.preventDefault();
+      const input = document.getElementById('aiQuestionInput');
+      const q = input.value.trim();
+      if (!q) return;
+      input.value = '';
+
+      const chat = document.getElementById('aiChatBox');
+      chat.innerHTML += `<div class="p-2.5 rounded-xl bg-sky-500/15 border border-sky-400/30 ml-6"><strong>আপনি:</strong> ${esc(q)}</div>`;
+
+      const used = getAiUsed();
+      let reply = '';
+      if (used >= AI_QUOTA) {
+        reply = `ব্যবহারসীমা (${AI_QUOTA}/${AI_QUOTA}) পূর্ণ হয়েছে। ফ্রি লোকাল তথ্য: ` + localBhumiAnswer(q);
+      } else {
+        localStorage.setItem(KEYS.AI_USED, String(used + 1));
+        updateAiQuotaLabel();
+        reply = localBhumiAnswer(q);
+      }
+
+      chat.innerHTML += `<div class="p-2.5 rounded-xl bg-emerald-500/15 border border-emerald-400/30 mr-4"><strong>জামান ভূমি সহকারী:</strong> ${esc(reply)}</div>`;
+      chat.scrollTop = chat.scrollHeight;
+    }
+
+    /* Booking & Tracker */
+    function getApps() {
+      return readJson(KEYS.APPS, SEED_APPS);
+    }
+
+    function submitBooking(e) {
+      e.preventDefault();
+      const apps = getApps();
+      const id = `ZSC-${1003 + apps.length}`;
+      apps.unshift({
+        id,
+        name: document.getElementById('bName').value.trim(),
+        phone: document.getElementById('bPhone').value.trim(),
+        service: document.getElementById('bService').value,
+        status: 'আবেদন গৃহীত',
+        notes: `${document.getElementById('bLocation').value.trim()} ${document.getElementById('bNotes').value.trim()}`.trim()
+      });
+      writeJson(KEYS.APPS, apps);
+      e.target.reset();
+      document.getElementById('bookingConfirm').textContent = `✓ ট্র্যাকিং আইডি: ${id}`;
+      renderTracker();
+      renderAdminRows();
+      toast(`আবেদন গৃহীত! আইডি: ${id}`);
+    }
+
+    function renderTracker() {
+      const f = (document.getElementById('trackerFilter').value || '').trim().toLowerCase();
+      const apps = getApps().filter((a) => !f || a.id.toLowerCase().includes(f) || a.name.toLowerCase().includes(f));
+      document.getElementById('trackerList').innerHTML = apps
+        .map(
+          (a) => `<div class="exec-subtle rounded-xl p-2.5 flex items-start justify-between gap-2 border border-orange-400/25">
+            <div><strong class="text-amber-400">${esc(a.id)}</strong> • <strong>${esc(a.name)}</strong> (${esc(a.phone)})<div class="exec-muted">${esc(a.service)} — ${esc(a.notes)}</div></div>
+            <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 font-bold shrink-0">${esc(a.status)}</span>
+          </div>`
+        )
+        .join('');
+    }
+
+    /* Reviews */
+    function getReviews() {
+      return readJson(KEYS.REVIEWS, SEED_REVIEWS);
+    }
+
+    function renderReviews() {
+      document.getElementById('reviewsBox').innerHTML = getReviews()
+        .map(
+          (r) => `<div class="exec-subtle rounded-xl p-2.5 border border-amber-400/25">
+            <div class="flex justify-between font-bold"><span>${esc(r.author)}</span><span class="text-amber-400">${'★'.repeat(r.rating)}</span></div>
+            <div class="exec-muted mt-0.5">${esc(r.text)}</div>
+          </div>`
+        )
+        .join('');
+    }
+
+    function addReview(e) {
+      e.preventDefault();
+      const revs = getReviews();
+      revs.unshift({
+        author: document.getElementById('revAuthor').value.trim(),
+        rating: Number(document.getElementById('revRating').value) || 5,
+        text: document.getElementById('revText').value.trim()
+      });
+      writeJson(KEYS.REVIEWS, revs);
+      e.target.reset();
+      renderReviews();
+      toast('রিভিউ সংরক্ষিত হয়েছে');
+    }
+
+    /* Admin Panel (zsc2026) */
+    function openAdminModal() {
+      document.getElementById('adminModal').classList.remove('hidden');
+    }
+
+    function closeAdminModal() {
+      document.getElementById('adminModal').classList.add('hidden');
+    }
+
+    function unlockAdmin() {
+      if (document.getElementById('adminPassInput').value.trim() === 'zsc2026') {
+        document.getElementById('adminGate').classList.add('hidden');
+        document.getElementById('adminBody').classList.remove('hidden');
+        renderAdminRows();
+        toast('অ্যাডমিন আনলক হয়েছে');
+      } else {
+        toast('ভুল পাসকোড! zsc2026 দিন');
+      }
+    }
+
+    function saveAdminApp(e) {
+      e.preventDefault();
+      const editId = document.getElementById('admEditId').value;
+      const apps = getApps();
+      const payload = {
+        name: document.getElementById('admName').value.trim(),
+        phone: document.getElementById('admPhone').value.trim(),
+        service: document.getElementById('admService').value.trim(),
+        status: document.getElementById('admStatus').value,
+        notes: document.getElementById('admNotes').value.trim()
+      };
+      if (editId) {
+        const idx = apps.findIndex((a) => a.id === editId);
+        if (idx !== -1) apps[idx] = { ...apps[idx], ...payload };
+        document.getElementById('admEditId').value = '';
+      } else {
+        apps.unshift({ id: `ZSC-${1003 + apps.length}`, ...payload });
+      }
+      writeJson(KEYS.APPS, apps);
+      e.target.reset();
+      renderAdminRows();
+      renderTracker();
+      toast('সংরক্ষিত হয়েছে');
+    }
+
+    function editAdminRow(id) {
+      const a = getApps().find((x) => x.id === id);
+      if (!a) return;
+      document.getElementById('admEditId').value = a.id;
+      document.getElementById('admName').value = a.name;
+      document.getElementById('admPhone').value = a.phone;
+      document.getElementById('admService').value = a.service;
+      document.getElementById('admStatus').value = a.status;
+      document.getElementById('admNotes').value = a.notes || '';
+    }
+
+    function deleteAdminRow(id) {
+      writeJson(KEYS.APPS, getApps().filter((x) => x.id !== id));
+      renderAdminRows();
+      renderTracker();
+      toast('মুছে ফেলা হয়েছে');
+    }
+
+    function renderAdminRows() {
+      document.getElementById('adminRows').innerHTML = getApps()
+        .map(
+          (a) => `<tr>
+            <td class="p-2 font-bold">${esc(a.id)}</td>
+            <td class="p-2"><strong>${esc(a.name)}</strong><br><span class="exec-muted">${esc(a.phone)}</span></td>
+            <td class="p-2">${esc(a.service)}<br><span class="exec-muted">${esc(a.notes || '')}</span></td>
+            <td class="p-2 font-bold">${esc(a.status)}</td>
+            <td class="p-2 text-right whitespace-nowrap">
+              <button type="button" onclick="editAdminRow('${a.id}')" class="px-2 py-1 rounded bg-sky-500/20 text-sky-300 font-bold cursor-pointer">এডিট</button>
+              <button type="button" onclick="deleteAdminRow('${a.id}')" class="px-2 py-1 rounded bg-rose-500/20 text-rose-300 font-bold cursor-pointer">ডিলিট</button>
+            </td>
+          </tr>`
+        )
+        .join('');
+    }
+
+    function saveSnapshot() {
+      writeJson(KEYS.SNAP, { apps: getApps(), reviews: getReviews(), cart: getCart() });
+      toast('স্ন্যাপশট সেভ হয়েছে');
+    }
+
+    function restoreSnapshot() {
+      const s = readJson(KEYS.SNAP, null);
+      if (!s) return toast('কোনো স্ন্যাপশট নেই');
+      if (s.apps) writeJson(KEYS.APPS, s.apps);
+      if (s.reviews) writeJson(KEYS.REVIEWS, s.reviews);
+      if (s.cart) writeJson(KEYS.CART, s.cart);
+      renderTracker();
+      renderAdminRows();
+      renderReviews();
+      renderCart();
+      toast('স্ন্যাপশট রিস্টোর হয়েছে');
+    }
+
+    function downloadFile(content, name, type) {
+      const blob = new Blob([content], { type });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = name;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function exportJson() {
+      downloadFile(JSON.stringify({ apps: getApps(), reviews: getReviews(), cart: getCart() }, null, 2), 'zaman-survey-data.json', 'application/json');
+      toast('.json ডাউনলোড হয়েছে');
+    }
+
+    function exportHtml() {
+      downloadFile('<!DOCTYPE html>\n' + document.documentElement.outerHTML, 'index.html', 'text/html;charset=utf-8');
+      toast('index.html ডাউনলোড হয়েছে');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const dInput = document.getElementById('rDate');
+      if (!dInput.value) dInput.value = new Date().toISOString().slice(0, 10);
+      applyLang();
+      updateA4Watermark();
+      updateConverter();
+      calculateFaraid();
+      syncReport();
+      renderPortals();
+      populateDivisions();
+      renderCart();
+      updateAiQuotaLabel();
+      renderTracker();
+      renderReviews();
+    });
+  </script>
+</body>
+</html>
